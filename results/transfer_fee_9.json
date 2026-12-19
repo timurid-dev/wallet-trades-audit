@@ -1,0 +1,92 @@
+[
+ {
+  "wallet": "DK4ydTRfrp4qdAaBQkREm53vBboUJhoKBPiDGqjQ4jGe",
+  "mint": "6ZjXu9fMvvEWwpZFTvNaGfkYQU48VvHLYWmb5Uqbco3C",
+  "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "transferFeeBps": 300,
+  "receivedOverRecorded": 0.9699999999999873,
+  "shortfall": 188179.92876499984,
+  "engineHeld": 188179.92876499984,
+  "sig": "xUSs6UbUMFWrq1o3g911fjkjeA4K7HgxbQMcUFo2ZoNDLekUE1XFSDE3ffGiMPCxhiGNBrHdDN3whih7Wv9wiTG"
+ },
+ {
+  "wallet": "9HwEA8Q49KkbS9AhMAZQzRr4dhcK9aqM1Z4NpUyNzmhQ",
+  "mint": "6HU4CmRb15C2nQDx8Ld2f2W2wTdmog6aZiiXdrT5Pzi8",
+  "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "transferFeeBps": 300,
+  "receivedOverRecorded": 0.9699999999983034,
+  "shortfall": 13793.402622000023,
+  "engineHeld": 26155.942010000043,
+  "sig": "ymfzx7ENawyWsxsbj6P9bEe3Vq4Rgmws82ogTRBgYum1HVKQ1vxB7TzcR3K3Kherry3vrL7rLaa4wZeHybjrDfs"
+ },
+ {
+  "wallet": "AuwynYZzmr5kfHfHCx8QrUyzMfyCxtPkh6paVCDJeahG",
+  "mint": "YteuJZz7Rk7yL8ZZ5ixvPihoipq36jiSJPUjdtemZuD",
+  "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "transferFeeBps": 300,
+  "receivedOverRecorded": 0.9699999999992058,
+  "shortfall": 37018.246849999996,
+  "engineHeld": 37018.246849999996,
+  "sig": "TMLkzx7zy9o5ePx4WkGFA48B3gxXjJsifV5Thsyk8AW3dPUcAMsmn2xNxJZ1iokHPqxLJbRswibTNkYTdG8p6UA"
+ },
+ {
+  "wallet": "AuwynYZzmr5kfHfHCx8QrUyzMfyCxtPkh6paVCDJeahG",
+  "mint": "DQTmLdVVKWqXhz5yXXMAj8rWJcvVAmbpnyBrcRqGxytP",
+  "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "transferFeeBps": 100,
+  "receivedOverRecorded": 0.9899999999999572,
+  "shortfall": 93627.60175999999,
+  "engineHeld": 172415.22864000127,
+  "sig": "5BXUmwLWJMpRkpq3n5SedXK24inA6kvccQMiXTPu7RcxdG8pmJbXEoG9RdieZzdi3TP9EFqx3rc8Pi9foEWDrVBE"
+ },
+ {
+  "wallet": "DERGaJoF58rQ9LxqncoKPRRRim8mEWFn7M2kRMpAqhUs",
+  "mint": "EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod",
+  "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "transferFeeBps": 100,
+  "receivedOverRecorded": 0.9899999999980912,
+  "shortfall": 3195.542090999952,
+  "engineHeld": 4094.7902679999825,
+  "sig": "3CB5TTbdHy6VXkdXRCKDg6QtjZ6u4owLWJoMyMqoHvjsTssZGGXwukJqrm7WdCafQi8LBmSxo4aN2ruQubGNgHaE"
+ },
+ {
+  "wallet": "Dq5hTd4pL41YFr4ie7rG6DYoKfPGWv7k7bKpYymyRJCu",
+  "mint": "6JAnNqj9K6hvMCMCwkcnmLpuiacX43CCF5EKsRT2KbfR",
+  "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "transferFeeBps": 100,
+  "receivedOverRecorded": 0.9899999999956909,
+  "shortfall": 1972.6003940000082,
+  "engineHeld": 3460.087803000002,
+  "sig": "3Hsi9GHATEiM3tXH1SvehQQXjrhqAexHNits28EBQ7FHQ9YuYWDrMWtPqrsLbK9Xt2KdrvXspUyZ9axnYmU5PmND"
+ },
+ {
+  "wallet": "DtrF75zzLE6ndmDwpWepSn8m9iJ8B6GMW46ugJfsC3qw",
+  "mint": "FPPGF5RNgCvNzqrRqWrkgkL4YQhzqKMNVtD1kWk1ooqg",
+  "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "transferFeeBps": 300,
+  "receivedOverRecorded": 0.9699999999973389,
+  "shortfall": 2592.8615569999965,
+  "engineHeld": 2592.8615569999965,
+  "sig": "4ATYKidqhFZKtmFMBLQW1uW4N3LPkkZaoZ1ShHeA7fcZncYtoARA52YZ4MKuAvURVrHzJp8PpJwjexQVcAKUeYd8"
+ },
+ {
+  "wallet": "DERGaJoF58rQ9LxqncoKPRRRim8mEWFn7M2kRMpAqhUs",
+  "mint": "8rq59Z7rjezyuJpEYBCCWG7iEdEuL6EevpUfMoqbcBQ5",
+  "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "transferFeeBps": 100,
+  "receivedOverRecorded": 0.9899999999995913,
+  "shortfall": 20556.440637000138,
+  "engineHeld": 31051.276169000193,
+  "sig": "3wbShAf6iXD8aUSTzSwTFYozYUSbYW6NpEYfJL1iMfDxkHVfTGPBdR8jdg49e9yzqQEC4h1TTQqXRga2eV2h6kjA"
+ },
+ {
+  "wallet": "DERGaJoF58rQ9LxqncoKPRRRim8mEWFn7M2kRMpAqhUs",
+  "mint": "6NbLeQbCL9Riqp82dQwCft1Ki9B92SZ1xYkFuARV3X6H",
+  "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "transferFeeBps": 100,
+  "receivedOverRecorded": 0.9899999999988409,
+  "shortfall": 7937.069538999931,
+  "engineHeld": 10092.45295200008,
+  "sig": "56YgRMzP5eFayGpLeKLYhN3XMhsR716zeFWG81gSeSZAMjHdcccPvbNojdoz3cS2r5bQmPhXSN2uvGwZ6BNuU3Pi"
+ }
+]

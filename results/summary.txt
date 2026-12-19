@@ -1,0 +1,50 @@
+positions 150, wallets 72
+
+class                 n   share  95% CI (bootstrap over wallets)  wallets  engine pnl $
+pass_through         71   47.3%   38.3- 56.8%      48     -8580
+sold_unrecorded      51   34.0%   23.7- 44.7%      29     -6689
+  /none              42   28.0%   18.8- 37.2%      25     -6121
+  /hop                9    6.0%    2.6-  9.8%       9      -569
+transferred          18   12.0%    6.0- 19.0%      14     -1868
+other                 9    6.0%    1.4- 11.6%       6      -347
+burned                1    0.7%    0.0-  2.2%       1         0
+
+reconciled outflow >= 90% of engine held: 128 of 150
+pass_through with no wallet-owned account for the mint in the opening buy: 44
+
+fee payers
+  pass_through       n  71  payer != wallet  19  top (payer, positions, wallets) [('AgmLJBMD', 18, 14), ('Cd8yCheH', 5, 1), ('ChW3HjqM', 3, 1)]
+  /none              n  42  payer != wallet  42  top (payer, positions, wallets) [('AgmLJBMD', 34, 20), ('FHpcNSe6', 6, 3), ('tEHiD8x3', 1, 1)]
+  /hop               n   9  payer != wallet   7  top (payer, positions, wallets) [('AgmLJBMD', 7, 7), ('69otXNkB', 1, 1), ('7XAEdis8', 1, 1)]
+  transferred        n  18  payer != wallet  10  top (payer, positions, wallets) [('E6nB9Njz', 4, 1), ('F28jf6cC', 1, 1), ('BhScZAKE', 1, 1)]
+
+pass_through, every recorded buy checked: positions 71, buy txs 543, rpc missing 0
+  buy txs that delivered nothing to the wallet: 523
+  positions where the wallet received <=1% of what was recorded as bought: 67; 1-50%: 3; 50-95%: 1; >=95%: 0
+
+missing sales, default request: 51 txs
+  tx hash in wallet's list at all: 9; in fee payer's list: 48
+  selling leg not found: 3
+  selling leg under fee payer: 48
+  payer-list rows with tx_from_address == payer: 105 of 105
+
+missing sales, include_anomalous=true: 51 txs
+  tx hash in wallet's list at all: 9; in fee payer's list: 48
+  selling leg under fee payer: 48
+  selling leg under wallet, flagged anomalous: 3
+  payer-list rows with tx_from_address == payer: 105 of 105
+
+phantom buys: in wallet's own list 71 of 71; rows with tx_from_address == wallet 116 of 116; sponsored ones also in payer's list 2 of 19
+
+'other': Token-2022 transfer fee configured on 9 of 9 mints; received/recorded matches 1 - fee in 9
+
+random swaps paid by one sponsor: 60 txs, 59 users, lookup errors 0
+  sell: 26 | leg under user 17 (anomalous only 0) | under sponsor 8 | neither 1
+  buy: 34 | leg under user 28 (anomalous only 1) | under sponsor 6 | neither 0
+  tx in both lists: 0
+  user-list legs with tx_from_address == user: 46 of 46
+  sponsor-list legs with tx_from_address != user: 15 of 15
+  top-level programs, user (45): [('DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH', 38), ('6JM5ERw7bT2mAirTthqBxox82NVtT9KVVWt3M6qJtPEM', 10), ('JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4', 7)]
+  top-level programs, sponsor (14): [('proVF4pMXVaYqmy4NjniPh4pqKNfMmsihgd4wdkCX3u', 14), ('6JM5ERw7bT2mAirTthqBxox82NVtT9KVVWt3M6qJtPEM', 3)]
+  top-level programs, neither (1): [('6JM5ERw7bT2mAirTthqBxox82NVtT9KVVWt3M6qJtPEM', 1), ('proVF4pMXVaYqmy4NjniPh4pqKNfMmsihgd4wdkCX3u', 1)]
+  missing sales paid by AgmLJBMD (41), top-level programs: [('proVF4pMXVaYqmy4NjniPh4pqKNfMmsihgd4wdkCX3u', 36), ('6JM5ERw7bT2mAirTthqBxox82NVtT9KVVWt3M6qJtPEM', 7), ('JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4', 5), ('3z9ThahwhaSsYBpxqMtG7KaPzQspeXeUFGSEajrLxR7t', 1)]

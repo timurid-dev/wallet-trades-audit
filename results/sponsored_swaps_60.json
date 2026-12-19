@@ -1,0 +1,1219 @@
+[
+ {
+  "tx": "LgK4De4TpdyR3EyxdNSa69HTDBJmkBUKfUh9XESwcPDy8fPA9HgN3jXvBN1BeDttW7Uhq9zLF91UWudKCMLarjF",
+  "blockTime": 1791182918,
+  "user": "38tDK1QQLPL2M9rHv8tMHVUXue3teFV86k3sNKPcckjS",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "buy",
+  "mint": "Aqv8Gj8MesSzuEsgigq4kEDWVRFHgPUZq4Po4Q1Mpump",
+  "userTokenDelta": 110848.048409,
+  "listedUnder": "feePayer",
+  "userList": [],
+  "feePayerList": [
+   {
+    "anomalous": false,
+    "txFrom": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51"
+   }
+  ],
+  "topLevelPrograms": [
+   "proVF4pMXVaYqmy4NjniPh4pqKNfMmsihgd4wdkCX3u"
+  ]
+ },
+ {
+  "tx": "ZdNWvoqVJjRjoVpKKLdCg4cXfQUR2xa8BPsU2PU3fwwGiP1HaU8sazZYM9ypPZwrsB8LxaXSa7C8nngQCWhYswL",
+  "blockTime": 1791182922,
+  "user": "GHzhVwVApuufJgURpW6X1XYGP2yVbVJ4JjMmYyWYHD41",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "sell",
+  "mint": "2fLwLvf7qPPw498A7287SLkqdQUrnX4nSHJ81juGf5pt",
+  "userTokenDelta": -983519.832024,
+  "listedUnder": "feePayer",
+  "userList": [],
+  "feePayerList": [
+   {
+    "anomalous": false,
+    "txFrom": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51"
+   }
+  ],
+  "topLevelPrograms": [
+   "proVF4pMXVaYqmy4NjniPh4pqKNfMmsihgd4wdkCX3u"
+  ]
+ },
+ {
+  "tx": "FnJxsicdqBaL44xH9WsbSoYGEcMyfQLmSq589qBiQTDtxMvAYQp5pq83G2Am3oUBkfeCWnTNcJbkBi84fhnBHVN",
+  "blockTime": 1791182952,
+  "user": "E1b1QX2RTwAEhJnq39AqpHQJqyzcuztqNiLEoGhfadRA",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "sell",
+  "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+  "userTokenDelta": -0.01255332,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "E1b1QX2RTwAEhJnq39AqpHQJqyzcuztqNiLEoGhfadRA"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "5rw5Qo9CGHEnxQGb2Zj8kwtS3qUvVDHi4GVDjxRwqB9ZuzbGXFrAbhrwQSiNcnfnjexHBod3PferejomXTVbx7R6",
+  "blockTime": 1791182967,
+  "user": "E2S4xVMXxCPekSCaecv3JpV1srgdSTNrtjHjTaJGyyTB",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "sell",
+  "mint": "Aqv8Gj8MesSzuEsgigq4kEDWVRFHgPUZq4Po4Q1Mpump",
+  "userTokenDelta": -29555.746135,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "E2S4xVMXxCPekSCaecv3JpV1srgdSTNrtjHjTaJGyyTB"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "UurTGFfbd9nwTV9tGksuqx3SbKGTaMjThmSZJTf32uvKpPBVKhYXwAkoysummoeR622jYYGU6zXXNdrJ2XPQWeR",
+  "blockTime": 1791182894,
+  "user": "DxDpFibJSGntsMmFqJ8z6B4aHK68xcVQuNbwBVTEE9Gd",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "sell",
+  "mint": "6iAj2oywQMiD9NeyTcW1S7UtG7e3jSK7Ud5ZJDqJpump",
+  "userTokenDelta": -26452.684558,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "DxDpFibJSGntsMmFqJ8z6B4aHK68xcVQuNbwBVTEE9Gd"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "wghkNVvUrVbJxNSi92h8wq8hLcdfJ2j3aCucbywzU6Fsz2ELfuFDhjndmX6P6M7dikaycgyhz2hkbBEs8nvThEp",
+  "blockTime": 1791182967,
+  "user": "2fg8CsuDqNa8f1HESejAxtKzLjkzzwpHKo6kiGsPGQze",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "sell",
+  "mint": "DW13bbbxSqFRgPkSeQurbMgH2eGyxEXca3sa54Gjpump",
+  "userTokenDelta": -522114.701758,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "2fg8CsuDqNa8f1HESejAxtKzLjkzzwpHKo6kiGsPGQze"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "2pR5gnddLguQ14PxPXHBGR4NrtnFn5vHXSFqZzYzGYNRyvuo9uvmFCFc3KeG7fsvcR66R3qvVs6YN3zfBaXFjiDS",
+  "blockTime": 1791182974,
+  "user": "65ujkLsGL2N7iBZWzCTHF8YFsr9gU9J536HzHe1GEmXz",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "buy",
+  "mint": "4PhBqPwaoDSjZApVTmiN5dtVamPDGZPUXehWfqQUBXVW",
+  "userTokenDelta": 861889.2565220001,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "65ujkLsGL2N7iBZWzCTHF8YFsr9gU9J536HzHe1GEmXz"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "z7JjHPoD42Q1M8CzDprBTENRuxRf33WYgKMbBYcJyUiq9LfWBbM6ozHT7MKNFzMM9HkiahNBJa2BSe5T34eGPSw",
+  "blockTime": 1791182975,
+  "user": "AFAKRtKuN773mt4E4E2kZkuBKxoT12MGKS77ZFhpbmjf",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "buy",
+  "mint": "4Yo1YVSoF3wxeUp4vbTb5j9HnzA7F8CsFdSwpuC5pump",
+  "userTokenDelta": 8728010.670349,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "AFAKRtKuN773mt4E4E2kZkuBKxoT12MGKS77ZFhpbmjf"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "3QtuZ7TCHp4H6ZxGXJZuMLM4u1dKZszw6grPSBJUTowQrsd1MHT5nJAU5pxiCvrAUuncbbM18fQpCUcgkACFryut",
+  "blockTime": 1791182954,
+  "user": "Bn3UAhq7oLfp354zaHcVUBbt696F9Dxo4fxp4SfXq8Dx",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "sell",
+  "mint": "AUoEBhN3DYnPRDvNsiXv5zu2Qu6f116Yjr6iBHD1pump",
+  "userTokenDelta": -5875594.077585,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "Bn3UAhq7oLfp354zaHcVUBbt696F9Dxo4fxp4SfXq8Dx"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "hMCFgbwQ1k8jPDTPDiFc9KrcSQ8mBrUDuHcUujEBkSRK6iZ3gxvUzALQ9hHWpvYfwWemy9XWkwgCWKCvjWAjiY1",
+  "blockTime": 1791182977,
+  "user": "4oKHmgHrsNnZJm1uA3EMTtD1HZ1ojYwmMkMnyajPu8J5",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "buy",
+  "mint": "BL5hxsQ8nRDb9x6SVVyUaBve7HZcXnK6PJgRUEvJpump",
+  "userTokenDelta": 721.750423,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "4oKHmgHrsNnZJm1uA3EMTtD1HZ1ojYwmMkMnyajPu8J5"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "5Lmu8FadGiFSshFaPQW69ziBxRWabJ7X84BwGVXYgdA8vaxyxnsgLsbPXnYWFUt4HmeJkuzMTbNSq4UYy59JgvGD",
+  "blockTime": 1791182948,
+  "user": "73tNGAk1Mjp4dGqcLVCJxAsg61zWfYhFKz6iN5nSEfMN",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "buy",
+  "mint": "Aqv8Gj8MesSzuEsgigq4kEDWVRFHgPUZq4Po4Q1Mpump",
+  "userTokenDelta": 8033.7493890000005,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "73tNGAk1Mjp4dGqcLVCJxAsg61zWfYhFKz6iN5nSEfMN"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "5jkgL8ffUhEjZXebvGQkgE2XKKWj8rmXZ9WZZdNPYWCaKxerWF4Sp8D1kURa6po1aqPpJnQ7KV135SosX7pdvjWc",
+  "blockTime": 1791182968,
+  "user": "GZxJSkkpbJrAQxMHwA14tJkkmgXAdZaWvHabjMLgJhra",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "buy",
+  "mint": "GKYfx9BfjTmpn88YWvqei7rjBuqBV83bMKzZzmgpsreW",
+  "userTokenDelta": 2964797.863177,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": true,
+    "txFrom": "GZxJSkkpbJrAQxMHwA14tJkkmgXAdZaWvHabjMLgJhra"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4"
+  ]
+ },
+ {
+  "tx": "4xz4TzxGLQ31WVSoWJfU8dV7Bq9p9QfCmZhf2kEPvWXqfjVpuhdRYWSjLW9LhL9aytyGGwSV86faeyVyWUGTJuWx",
+  "blockTime": 1794099703,
+  "user": "7iLX2oxmzGQPjjkTUzX7ZgarPbwhcoRYycrsMMrpMDik",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "sell",
+  "mint": "DKoRBqJZVxES37pnQ7ZWC2mwbsmpYEHsBskU6FtVAL8E",
+  "userTokenDelta": -3729669.790442,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "7iLX2oxmzGQPjjkTUzX7ZgarPbwhcoRYycrsMMrpMDik"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4"
+  ]
+ },
+ {
+  "tx": "5uWdire9Zd9Y28ZK6A5X5iD5B4w66udtEF6XBs8h5VztigPEoCZAqqgNWdN5PNSH1Tv9rFodnjGPRXLiye3fH32h",
+  "blockTime": 1794099738,
+  "user": "Fdn3YsyqRKQmdh8viKL4RPVRZPhrwcc4EkqQADqwJ7CT",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "buy",
+  "mint": "8SQXVMEfccBmErcbFsdvk3iMjyTYbFt2vUHGKyLYpump",
+  "userTokenDelta": 78088.979298,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "Fdn3YsyqRKQmdh8viKL4RPVRZPhrwcc4EkqQADqwJ7CT"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "3vsoLmyQF6Mv8p5d4uykSQiCLnmnjY1NdgyDo3D9to5c9rS75AmQfpN8nK7o84Wz78CTw4y3G3pivMMozY8oE7Cd",
+  "blockTime": 1794099716,
+  "user": "EQnDjoFiMf9Cbt3VSPvfQkmXDNYTnsVq97oX6bA7m2iA",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "sell",
+  "mint": "5T26LM6dkFwSm33m64dfcJty7b9S3xFTsXt9hxwZpump",
+  "userTokenDelta": -901373.424473,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "EQnDjoFiMf9Cbt3VSPvfQkmXDNYTnsVq97oX6bA7m2iA"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4"
+  ]
+ },
+ {
+  "tx": "58KCjW2hEHo6jRH4NDhoPPT9LHUr7k9xzCw3dYrLuL6VzUzmVgHiJJHq3neausqS317hsggHS78FPdzXv7ewSkGq",
+  "blockTime": 1794099775,
+  "user": "Aeh19NwzkkKC9mmWAbgf2EHQ5eh3WMF67z4Z4yFfuDkm",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "sell",
+  "mint": "HHgNzGNwvS4MPWqDXp2zkwLEpsxASiWZGtW3MYbV1NhF",
+  "userTokenDelta": -190553.690094,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "Aeh19NwzkkKC9mmWAbgf2EHQ5eh3WMF67z4Z4yFfuDkm"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4"
+  ]
+ },
+ {
+  "tx": "37xzvduhoVswZrw12huJgJWbQcuDRgkLiWqb6Ni2nyiX3RKQ2aSv9P3rnD17qF42vXCUTCtTxuZYY6Rkn3xbB24i",
+  "blockTime": 1794099793,
+  "user": "5LMSVauYEqyoV1LRDSRs8Q2VeSCcrDDEAh2bqYCnxyFG",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "buy",
+  "mint": "22JKmY9YZfnQfb3pGYb6hctL5Jyvv3zhL3nQ8oyNuoYp",
+  "userTokenDelta": 1167714.975212,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "5LMSVauYEqyoV1LRDSRs8Q2VeSCcrDDEAh2bqYCnxyFG"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "5sTmkwvWZLy4v4Z6B7oqPWgTXU4LznKVQTCAXwt12pgwGVt3HgzXZZQkgwS5j5JHUm6mHUvomjhc3AzyKoxexc2M",
+  "blockTime": 1794099845,
+  "user": "4i1YhFDeL7RSMHn4WKZaqQX9pjdRuLztXY8nXaSTzqLM",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "sell",
+  "mint": "DKoRBqJZVxES37pnQ7ZWC2mwbsmpYEHsBskU6FtVAL8E",
+  "userTokenDelta": -1364900.78713,
+  "listedUnder": "feePayer",
+  "userList": [],
+  "feePayerList": [
+   {
+    "anomalous": false,
+    "txFrom": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51"
+   }
+  ],
+  "topLevelPrograms": [
+   "proVF4pMXVaYqmy4NjniPh4pqKNfMmsihgd4wdkCX3u"
+  ]
+ },
+ {
+  "tx": "275aPyG9Am5wSA8hLRTFJF6HYxRWTL8XMrF3cXSmZHCzMt4Hs34YjYKPhABg58wTXpbxTHHdegtFfMvsRnxuUQjv",
+  "blockTime": 1794099788,
+  "user": "FAH3G8b8D2fktvTooN3VP1VBSX9hWo3cvA5UNxmP1veD",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "buy",
+  "mint": "HHgNzGNwvS4MPWqDXp2zkwLEpsxASiWZGtW3MYbV1NhF",
+  "userTokenDelta": 7319399.227362,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "FAH3G8b8D2fktvTooN3VP1VBSX9hWo3cvA5UNxmP1veD"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "2aRDC3eTiLETutbNLn1tXR4QdnWaYKmQQGaG3hS6dCFZRzYPuV5dJ2aUNY1w97dvUxHhfmdoP2qkpSnnBUdqF2eG",
+  "blockTime": 1794099846,
+  "user": "76HEPiqNkv2h7JfKBmD67GFJ4wtXkDqPCS2YAqktGGTf",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "buy",
+  "mint": "8rHoAfpdE89bi1SRRKaYUWfng3YpntoxZQyEQy9GPmZV",
+  "userTokenDelta": 84090.033363,
+  "listedUnder": "feePayer",
+  "userList": [],
+  "feePayerList": [
+   {
+    "anomalous": false,
+    "txFrom": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51"
+   }
+  ],
+  "topLevelPrograms": [
+   "proVF4pMXVaYqmy4NjniPh4pqKNfMmsihgd4wdkCX3u"
+  ]
+ },
+ {
+  "tx": "4w4DfCusDfZXb7gvAmyFjcsgZGKAVxHj4oWkMVd8rQdvgzqSvYpSQEQFRATUcyMRrpjKYeX7EAaXLUhjQJBU2jwJ",
+  "blockTime": 1794099792,
+  "user": "AWn52RCUnJWurs2zPcx2Rn7Kso7Dc6N9GHYYoggYZM2H",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "sell",
+  "mint": "FevRmdX2AdU5227ihMKCi8YLQgeaEEmyrcUk3FUEpump",
+  "userTokenDelta": -94962.2319,
+  "listedUnder": "feePayer",
+  "userList": [],
+  "feePayerList": [
+   {
+    "anomalous": false,
+    "txFrom": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51"
+   }
+  ],
+  "topLevelPrograms": [
+   "proVF4pMXVaYqmy4NjniPh4pqKNfMmsihgd4wdkCX3u"
+  ]
+ },
+ {
+  "tx": "53aWTAtqbpyeQWCzNTyp5CAoNxAS6RHyyyh8cdg4g9hTa7cHxeoP82wHx41UNDPYs9EX7Ykrd16CMZoxsg6WUYDG",
+  "blockTime": 1794099817,
+  "user": "EQnDjoFiMf9Cbt3VSPvfQkmXDNYTnsVq97oX6bA7m2iA",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "buy",
+  "mint": "2rizCum8tZD6fgmXZvp5oWszGSnedneaaA82QJLGpump",
+  "userTokenDelta": 688448.734416,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "EQnDjoFiMf9Cbt3VSPvfQkmXDNYTnsVq97oX6bA7m2iA"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "3WRebL8bvRrukQZD7Ys6fkvVcChk2KL2SNGozARPBFsYaZwjRYxd2mEmvqTtKUCUopcQD57fttL6Jy2qm4HzQ6G9",
+  "blockTime": 1794099762,
+  "user": "LFNkHaehkpegot55S5uSXTmt6snKHb8ZX837DpsqdG5",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "buy",
+  "mint": "Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr",
+  "userTokenDelta": 895.3806329999998,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "LFNkHaehkpegot55S5uSXTmt6snKHb8ZX837DpsqdG5"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "2mvANfeTfUYyvukZVd7aEANQttBW4zJWoMhCCpympHZxF25zuZULcoRu5iHvsQp35qqcjMiXQdUhiEYAQ3CJMSeP",
+  "blockTime": 1794099822,
+  "user": "54TDkXvGAr8r2tZWc2fhMc4DwbhbkHx2eWdTMuCGuzkV",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "sell",
+  "mint": "8SQXVMEfccBmErcbFsdvk3iMjyTYbFt2vUHGKyLYpump",
+  "userTokenDelta": -109526.20888,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "54TDkXvGAr8r2tZWc2fhMc4DwbhbkHx2eWdTMuCGuzkV"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "2oGQHebQKEf3GaKbcPWba7Wi4DXG49sfhX7LUXyhghna4xTkudXeNR93oyLnsWe8xxucZ2gMuNEYVp2eeY8WTcRn",
+  "blockTime": 1795274990,
+  "user": "GCB64PQUpvqzwSu8jbiT8ggEsdEHZxZqxjdWBSBb8Zar",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "sell",
+  "mint": "28cMJqpVyh3rjAF6KstGKpRg4JSK7LuadJgMUdsHpump",
+  "userTokenDelta": -910748.832368,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "GCB64PQUpvqzwSu8jbiT8ggEsdEHZxZqxjdWBSBb8Zar"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "62MVG42rUVaFodxMqkJstkpEkKadVDjzjy7FCVAD6FbcTfpBTmZf8NzdZtop9JQym8xezSEKyoeqs6xUNe1UJZ7N",
+  "blockTime": 1795274977,
+  "user": "H1C8oo9JKEddJbnvg6wFUaXBipbnwrTicy5ECQo4J9Ce",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "buy",
+  "mint": "8xegBRcvNUMYTtxno5DnPLMMHRXQg9RrUVnQwEVppump",
+  "userTokenDelta": 938815.015677,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "H1C8oo9JKEddJbnvg6wFUaXBipbnwrTicy5ECQo4J9Ce"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "52ztwAnpS4YAFGsjUUyRfeXvnjJtRnJWwCca52Y4kpgubj4yrhNLBsNgSatjbQQFXkW3PYPbtU25Qn9Zfueh8CMz",
+  "blockTime": 1795274923,
+  "user": "4i73ZxB8o131c2SACz1Aq6txnZphz1xwmYuAhyuP7md2",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "buy",
+  "mint": "8xegBRcvNUMYTtxno5DnPLMMHRXQg9RrUVnQwEVppump",
+  "userTokenDelta": 347604.5424680002,
+  "listedUnder": "feePayer",
+  "userList": [],
+  "feePayerList": [
+   {
+    "anomalous": false,
+    "txFrom": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51"
+   }
+  ],
+  "topLevelPrograms": [
+   "proVF4pMXVaYqmy4NjniPh4pqKNfMmsihgd4wdkCX3u"
+  ]
+ },
+ {
+  "tx": "2LtrEq2PyeUhmGrPcH7CCswPYfwHdzP2ZZdGrcfzuw7Y3baBspQQ3JoadRsLFVQwk4QD1AAdfSR1vGRJcTFSEpYD",
+  "blockTime": 1795274919,
+  "user": "9yzhaVURsxFjg8vov3ZDcUoJWd9n6Et4gSWk2E3pfbS9",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "buy",
+  "mint": "CHxDsSuSpKY4BmWi5h8WihFEzqqv2eTKy5BEXa8Epump",
+  "userTokenDelta": 625446.454344,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "9yzhaVURsxFjg8vov3ZDcUoJWd9n6Et4gSWk2E3pfbS9"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "3XgiM87oMEp363kxaBMRN2v5WBTxE89FPmFMcBnGpSmvmRe4kW2GXvmq3CoRcQShzZ9RrevK1HCbRWtRrU7q6V2L",
+  "blockTime": 1795275059,
+  "user": "86qy5W3S2K2Xqb9mxSKgyCgEHY33Vo98AjPyLGQCYVyC",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "buy",
+  "mint": "BUT4YZEesNZzGLZdLtvqSJWR7E9qXGYy7cFPAfz6pump",
+  "userTokenDelta": 250338.445276,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "86qy5W3S2K2Xqb9mxSKgyCgEHY33Vo98AjPyLGQCYVyC"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4"
+  ]
+ },
+ {
+  "tx": "xEF5PJ7nJpytx76PnZGDJ1ssjNXa1N1eVJQCx5oezkDhttM1yYnQL19cVkcFyvZjsGGjymVTKzTvgReWcgyAc7x",
+  "blockTime": 1795274975,
+  "user": "7c6D1aNNZEpM2p98XV4mKcRN7ZJs21EfNq5xRS6kipFq",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "buy",
+  "mint": "Gnyg3Qrnfec8ZdB5Bdo3vohL81Ta8JxHxZzUV7Ybpump",
+  "userTokenDelta": 1313166.498606,
+  "listedUnder": "feePayer",
+  "userList": [],
+  "feePayerList": [
+   {
+    "anomalous": false,
+    "txFrom": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51"
+   }
+  ],
+  "topLevelPrograms": [
+   "proVF4pMXVaYqmy4NjniPh4pqKNfMmsihgd4wdkCX3u"
+  ]
+ },
+ {
+  "tx": "54AsdV6xx5EBv8JqwBmJEE7Bdq56CW8pX7NBWcjt67jkEFdZvokGdTygdpvLRSS2Er7M7NBCtGLaYFYF7E7p6ixT",
+  "blockTime": 1795274908,
+  "user": "EQUNELHmM4UdiLGz7VM17EHyVNdUMY5AgnXy77YQ3WMH",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "buy",
+  "mint": "D7MyAD7k3AqJpg4uxjUcmL51EDHrEsJxkjUynsxcpump",
+  "userTokenDelta": 14538.123617999998,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "EQUNELHmM4UdiLGz7VM17EHyVNdUMY5AgnXy77YQ3WMH"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "VWatL9va8SNFpEVuLwp5DHHj5JMYCKagEvrVB5FSEJxKhawQ72cLr72v6um5xRsXNV4LUg9tSFA6HNnvbbwA43e",
+  "blockTime": 1795275046,
+  "user": "9TACUkgWH953Pc7H3QkYqxj3VP1y1zagjPPVp2xVB6eA",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "buy",
+  "mint": "MAXXib7SQAQn4ymrwhhR9qMRUcYv8BNhbQxizJn5CCk",
+  "userTokenDelta": 26948.658844999998,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "9TACUkgWH953Pc7H3QkYqxj3VP1y1zagjPPVp2xVB6eA"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4"
+  ]
+ },
+ {
+  "tx": "2ts1rwHbFWKQSpxUcRhHZCyGVJWocy5M9AWe376cmbvvgA8sypbZF6svKaQEaarjnjEMSNuFfbNtZtLiYz1c1Ag3",
+  "blockTime": 1795275024,
+  "user": "7jUBtkADoNEHzhmBD7BwaBiCGjHVANZQB4GwkgTwZhth",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "sell",
+  "mint": "EU9RwR3SHT9tvszyzWPPpxFcgDMgULvz5S8NEz6Mpump",
+  "userTokenDelta": -179485.310142,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "7jUBtkADoNEHzhmBD7BwaBiCGjHVANZQB4GwkgTwZhth"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4"
+  ]
+ },
+ {
+  "tx": "3uUdFHhD9Uhp8BUXYSmdg9UpTw8p3Eau7ERSZsAqET4m2MAva5YAhaUNgWqePWzDX67BqJUW9EGofkVVJ7bRtddW",
+  "blockTime": 1795274993,
+  "user": "EjKe4FhHoEGnffK3bzxPFgzd6D6WgMvvTroCgWCuvhic",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "sell",
+  "mint": "8xegBRcvNUMYTtxno5DnPLMMHRXQg9RrUVnQwEVppump",
+  "userTokenDelta": -143133.443625,
+  "listedUnder": "feePayer",
+  "userList": [],
+  "feePayerList": [
+   {
+    "anomalous": false,
+    "txFrom": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51"
+   }
+  ],
+  "topLevelPrograms": [
+   "proVF4pMXVaYqmy4NjniPh4pqKNfMmsihgd4wdkCX3u"
+  ]
+ },
+ {
+  "tx": "5RZNe98x8c4oruQ4RMAL6PkC4VRxMLiknCgUK9K8pkXM7h3MgPhtYhaZvLsmL9bpxqE2GtoES3bLNtixynzRSyq6",
+  "blockTime": 1795275058,
+  "user": "4T99zkghrJFf35Y3TUcuFTT4WG1Czrwa8wqyU9ykrXoK",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "sell",
+  "mint": "4htgg1WaAis8nui7d5PrHiou6YyNykzzA35yA53Vpump",
+  "userTokenDelta": -472124.955738,
+  "listedUnder": "feePayer",
+  "userList": [],
+  "feePayerList": [
+   {
+    "anomalous": false,
+    "txFrom": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51"
+   }
+  ],
+  "topLevelPrograms": [
+   "proVF4pMXVaYqmy4NjniPh4pqKNfMmsihgd4wdkCX3u"
+  ]
+ },
+ {
+  "tx": "pNMSZkbLMuzm1cecmaQotMg6UzXtDiUdfPgbfWVam838dgEL4TwM6yNpYCdJvzwjit76y27bNn1eA6vxLT5d2a3",
+  "blockTime": 1795274919,
+  "user": "HWXsxQ9vLbrBKVkgD4paaJN5jMko2mbxHrASoC6hKfUg",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "buy",
+  "mint": "3b7WvfRxRaoMuq4j6JWJzrL5mym3Km3QzfX5dqCopump",
+  "userTokenDelta": 57169.93520900002,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "HWXsxQ9vLbrBKVkgD4paaJN5jMko2mbxHrASoC6hKfUg"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "D3DqNS2LZ6xL2JifxDenj4roAWjfamcPEWcsN25nh33k9oqd7SseNaWsuFbSWy3a4xkBhQp81JP78cNYzqwVakn",
+  "blockTime": 1796561873,
+  "user": "4ti4k69t2RW9TstJynKYKqNm5quYC5DZ3K7pBNCoRJ9Y",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "sell",
+  "mint": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+  "userTokenDelta": -32838.55,
+  "listedUnder": "neither",
+  "userList": [],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "6JM5ERw7bT2mAirTthqBxox82NVtT9KVVWt3M6qJtPEM",
+   "proVF4pMXVaYqmy4NjniPh4pqKNfMmsihgd4wdkCX3u"
+  ]
+ },
+ {
+  "tx": "5xejcoe84ubXDms2TVn5pP1XWCcw68oFUaKyhSZCpsrd1e1mK5c8RwBAfhHpnXkkcY3gCLoiJ8hdJdBtyue786HU",
+  "blockTime": 1796562049,
+  "user": "C7hJ1kBe49V8swe4SZKh5U7y287WmVxZU2hnQZwyrfNH",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "buy",
+  "mint": "7Feem5zEhWhPeW1eTYZBVe8fJmVUqkM9j4pvQUURRDS6",
+  "userTokenDelta": 774043.409086,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "C7hJ1kBe49V8swe4SZKh5U7y287WmVxZU2hnQZwyrfNH"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "5Ne4skcKq3wshFDSvkQMUBL8dScMBgYemMrRguhDouN6yQL2KvKFiZZ4PMo3oyJjRPRjipcE7tsGwUo25mzhE4x6",
+  "blockTime": 1796562024,
+  "user": "5nCTZhabaZQJgjpLLLbEZVvbBwLUeiVMKybwzG1ye29c",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "sell",
+  "mint": "CYwtTeo5mDzsfDzBnZU38ex4qrDiAKFQsXWi5Efkpump",
+  "userTokenDelta": -5113088.828235,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "5nCTZhabaZQJgjpLLLbEZVvbBwLUeiVMKybwzG1ye29c"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "6JM5ERw7bT2mAirTthqBxox82NVtT9KVVWt3M6qJtPEM",
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "VfZ8us3QDAEFqhiYUGDZjno4eC6HU5ZwohqHuFDX9ghwyjCamRDkFAayMYfrDoQj758nHnKPdZWEUBSmRMUZuoP",
+  "blockTime": 1796562016,
+  "user": "81BSnm5fgN6htKqhBozsLs9d8gBpjqggSLsdb8n3ER9p",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "buy",
+  "mint": "HuAXPyDWDaMYFKuwQHpqL1oPnj93zdzWmtvFGzCeCUa7",
+  "userTokenDelta": 18623.173598999972,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "81BSnm5fgN6htKqhBozsLs9d8gBpjqggSLsdb8n3ER9p"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "6JM5ERw7bT2mAirTthqBxox82NVtT9KVVWt3M6qJtPEM",
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "5FZM8m9ymWascMX8ZPh7MCZEs3HwEQi6BeH5S7RafxQLXx1znDKRQwBAQWLGkNwHTXS6gXNEvzDgbSZzoxZCbvX8",
+  "blockTime": 1796561889,
+  "user": "5gcc75Y96b6NpapZKoJ7CZFYrCSxougcTiceKF8t5rGH",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "buy",
+  "mint": "HEpZtRSr9axfxRCSbzPSNbhqCDhut3avZeb9BorsVyuj",
+  "userTokenDelta": 2378747.575712,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "5gcc75Y96b6NpapZKoJ7CZFYrCSxougcTiceKF8t5rGH"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "44YpwGbpm2GBH9cwzQZjn2Sq5WAoEuphfZRZiy97x4fmeLnsqAXBQ67Krs8pixTndusQp3yKR7ic3FzyN6XmuuZJ",
+  "blockTime": 1796562040,
+  "user": "7DzmNh4gcte2eLj8nHHTYdatpGvrEw59jjE35634Lsfq",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "buy",
+  "mint": "HmUpR6agyLMXxGxKrLjj5wCi1yh9hP8ueEm2yddxpump",
+  "userTokenDelta": 205813.886561,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "7DzmNh4gcte2eLj8nHHTYdatpGvrEw59jjE35634Lsfq"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "6JM5ERw7bT2mAirTthqBxox82NVtT9KVVWt3M6qJtPEM",
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "52MfsbkSVetdkjjoimFWz33VT3QzmQe22ioD7h2EWH2DJTwtYXJ2ipMk9n2zZXNid2TjTGaJRmUcA44HGEM9cDqz",
+  "blockTime": 1796561883,
+  "user": "3ymXa4M4TcSjZc9Scu2UDT5t2TkVGmnm9WummiQcmkiV",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "buy",
+  "mint": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
+  "userTokenDelta": 1003600.809244,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "3ymXa4M4TcSjZc9Scu2UDT5t2TkVGmnm9WummiQcmkiV"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "6JM5ERw7bT2mAirTthqBxox82NVtT9KVVWt3M6qJtPEM",
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "9NRrW2hMPSPs6r46RrHh2oZcn9MCvh9Skt93Wyf1DCa8oVfu98b5uC4KgjgeksnkCcTQTU2XQrd82kDLbAXfR1w",
+  "blockTime": 1796561974,
+  "user": "EQV7itKe76yWTXRbFFRQGZunobJmhG4zmzwqe2UwhuqH",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "buy",
+  "mint": "HmUpR6agyLMXxGxKrLjj5wCi1yh9hP8ueEm2yddxpump",
+  "userTokenDelta": 13374.490505,
+  "listedUnder": "feePayer",
+  "userList": [],
+  "feePayerList": [
+   {
+    "anomalous": false,
+    "txFrom": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51"
+   }
+  ],
+  "topLevelPrograms": [
+   "proVF4pMXVaYqmy4NjniPh4pqKNfMmsihgd4wdkCX3u"
+  ]
+ },
+ {
+  "tx": "4QN7MLwfFeqWH3yMmr1i6Sc5nkuDwDpndvg1uwMksYsHq7nz7seERq4nt4snMTNtTQZR4USE478AhrCno2Vapusx",
+  "blockTime": 1796561963,
+  "user": "81GvPtm6e36WdYnw8PXCrh6NhKyVVcqx6e7NWy3WkvgS",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "buy",
+  "mint": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
+  "userTokenDelta": 352160.14755,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "81GvPtm6e36WdYnw8PXCrh6NhKyVVcqx6e7NWy3WkvgS"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "6JM5ERw7bT2mAirTthqBxox82NVtT9KVVWt3M6qJtPEM",
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "3UrPYzHHN2uK8X5VABc5vYNzyU8AhTwCpMtFzMh5ejFd8v1RRp1g3dB7ZJf3Zou7RxSKKC35jYpsupV3azmX4WiE",
+  "blockTime": 1796561838,
+  "user": "3Uk6HUhy7yyKUzRuY4BQEuXHAQ775hQGchLbcGwRdtLc",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "buy",
+  "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+  "userTokenDelta": 8824.340434,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "3Uk6HUhy7yyKUzRuY4BQEuXHAQ775hQGchLbcGwRdtLc"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "6JM5ERw7bT2mAirTthqBxox82NVtT9KVVWt3M6qJtPEM",
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "5jjMc7h8yKEfouTzxEh1SbiUJxNatdkFr2dAdaozdK2gt6X9kSrBvRZyd8F2hevSYwYhZSSmCtmAgiFmWwu8H6bv",
+  "blockTime": 1796561931,
+  "user": "9vqk5rNUaRc8o6nXbGx8kkYStdyGUAEutjWoZj5NhiPE",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "sell",
+  "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+  "userTokenDelta": -177.589964904,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "9vqk5rNUaRc8o6nXbGx8kkYStdyGUAEutjWoZj5NhiPE"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "6JM5ERw7bT2mAirTthqBxox82NVtT9KVVWt3M6qJtPEM",
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "2FrsipuUoMjuq8YTvdL9dKF8btZ3d7KqtsZL6izbdY4dJFAzgqR4DNgkczUwQHUJMGJPgnAt9UdWZN2C1Rhro2tH",
+  "blockTime": 1796561944,
+  "user": "Dg5yuExM4aq5ZZyg4fZ6gqBHVPQNDoZK5RvA5bdtZSin",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "sell",
+  "mint": "BMRBCyYbgpnzLqY6iivcj6o4r4Ac7oFTEPX6ivpmSTNK",
+  "userTokenDelta": -636089.916641,
+  "listedUnder": "feePayer",
+  "userList": [],
+  "feePayerList": [
+   {
+    "anomalous": false,
+    "txFrom": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51"
+   }
+  ],
+  "topLevelPrograms": [
+   "proVF4pMXVaYqmy4NjniPh4pqKNfMmsihgd4wdkCX3u"
+  ]
+ },
+ {
+  "tx": "55VQbD17EuRheFdZjt8KPDpq3KcDFZB8mSkJzXeFaZhUCyBFZ9yPnstpJgaEZwiii1NEqgz1UGWefJ5FM77UYuc9",
+  "blockTime": 1797420837,
+  "user": "7JDuUsu5rA1r3Rm4VFuBod9xU76tnguaE329YLjT8Ziy",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "buy",
+  "mint": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+  "userTokenDelta": 1593.714837,
+  "listedUnder": "feePayer",
+  "userList": [],
+  "feePayerList": [
+   {
+    "anomalous": false,
+    "txFrom": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51"
+   }
+  ],
+  "topLevelPrograms": [
+   "6JM5ERw7bT2mAirTthqBxox82NVtT9KVVWt3M6qJtPEM",
+   "proVF4pMXVaYqmy4NjniPh4pqKNfMmsihgd4wdkCX3u"
+  ]
+ },
+ {
+  "tx": "5BvrwtHVnUSdd2pYGrxKoQc9Vx5oLMNLV7S6CbgVcYBsDq6NKzGk5Mo3aRjv3k11JhJfVpDZau8N1MKWQFZH1oj5",
+  "blockTime": 1797420691,
+  "user": "6eUrvaEkyxp6fARuSDA8P5YXw76j3HGqLMfteVXSQo5M",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "buy",
+  "mint": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
+  "userTokenDelta": 15440.79177900008,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "6eUrvaEkyxp6fARuSDA8P5YXw76j3HGqLMfteVXSQo5M"
+   },
+   {
+    "anomalous": false,
+    "txFrom": "6eUrvaEkyxp6fARuSDA8P5YXw76j3HGqLMfteVXSQo5M"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "6JM5ERw7bT2mAirTthqBxox82NVtT9KVVWt3M6qJtPEM",
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "4vfDcYwfVPPAHwcEYEaUYxGfqcnJmKf84y4X5NZrR8e8ccWqtcMdHF4HzmL717pNziTAnwvsEbuyxoEN2EDniseY",
+  "blockTime": 1797420692,
+  "user": "BhMyvStrmJaeYyTkZFXgwqJJgAxbkNzEA5VEWS4a6yHu",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "sell",
+  "mint": "7iPC3r6vN5f7VDvYYziD7oQcuW6PJpaTEWSq5ruzETCH",
+  "userTokenDelta": -127455.787862,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "BhMyvStrmJaeYyTkZFXgwqJJgAxbkNzEA5VEWS4a6yHu"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "45D4zUFXowo3cePH6BcJq43UmKrKPg8o85XZEjzY8SoBRTUfbT6iekeNLcDEA1Ah64mnRdxa3vAHzpkECXP1NbdL",
+  "blockTime": 1797420768,
+  "user": "DmtnGHWJYeZAj3tbQD5rsHR5DgzVys9TrVJP17eZq5LB",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "buy",
+  "mint": "8nX5WMTxoaS5AxAtEELSVMGzmntJno4mys9bzfKKpump",
+  "userTokenDelta": 54836.594665,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "DmtnGHWJYeZAj3tbQD5rsHR5DgzVys9TrVJP17eZq5LB"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "2bzwwiLZpQiRhZBSAjiehFFjfcpcWg7LVHimD35eCUx7aXiMscFaRLcbvu7pUnkLrzuDSKLTkBTX1PUyCpCypTiV",
+  "blockTime": 1797420783,
+  "user": "FaPDE8gdKaD18EAqa6vQQMwjYVsRTwc4BJQ6bwv8c25K",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "sell",
+  "mint": "7iPC3r6vN5f7VDvYYziD7oQcuW6PJpaTEWSq5ruzETCH",
+  "userTokenDelta": -1017776.198984,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "FaPDE8gdKaD18EAqa6vQQMwjYVsRTwc4BJQ6bwv8c25K"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "65wa7j6k2dJXhDN2vzZGESiFd3HiMdXwT6xR7ZavdepUhJJRVWux9PAX5VRFAQEVvTypAbrcjitRVJ21k23k4gQm",
+  "blockTime": 1797420699,
+  "user": "BgtbcZm1SU6Uv2rog2Aw34aXuiLat1T63U7yJ2LwRrzR",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "sell",
+  "mint": "7iPC3r6vN5f7VDvYYziD7oQcuW6PJpaTEWSq5ruzETCH",
+  "userTokenDelta": -1030393.6773979999,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "BgtbcZm1SU6Uv2rog2Aw34aXuiLat1T63U7yJ2LwRrzR"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "2so1v52iBTuYYJKmby6yCefvPtvJpHGk5SvBquxh41xYdaA3JWD9S9dDqpxMJd5e18beXe6n29rKAQj5sJEBSotP",
+  "blockTime": 1797420845,
+  "user": "96xVQpovyAvKT7YbcVTYgmrecw8NzXCE7z945o8TszZt",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "buy",
+  "mint": "2e7K6UZ1nqWwygrDvsJLkeg3jyQ6tyMf5X7f2ka9pump",
+  "userTokenDelta": 781766.934721,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "96xVQpovyAvKT7YbcVTYgmrecw8NzXCE7z945o8TszZt"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "4Hdeww1hYDiQhUxzJTPtMe7DXAdt3nSM4U23Vi3nV6bXn6pw7xdec4yxpEVsC4yAUgB9MLp4brWQFfKKfNeoEsD5",
+  "blockTime": 1797420709,
+  "user": "4Abt1jndL9CT2uednBgRH2hgLMC9YCp17vao1e7JYg6A",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "buy",
+  "mint": "EizSSHo67DoooyQJS9eDu7CU8P7xCS9scv5Znf5i92pz",
+  "userTokenDelta": 1555116.298054,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "4Abt1jndL9CT2uednBgRH2hgLMC9YCp17vao1e7JYg6A"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "2uKKRiaT3c5qxQowBAQxHvVoT4pYRfjVygzvEPvz3Q9ZnqJiw5dQBNnkER2gYYgRZL23V8tyCgoVroUCKcNDaf57",
+  "blockTime": 1797420862,
+  "user": "H6CYvoFwzAZaKdDoz2HNUmkgmm6BFuZHtBZEuCfUwtCN",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "sell",
+  "mint": "HPtB7L65mfTwd4UQEKW3Fo5G1ASijF2iAXQEnDFnBTXh",
+  "userTokenDelta": -91445.67295700003,
+  "listedUnder": "feePayer",
+  "userList": [],
+  "feePayerList": [
+   {
+    "anomalous": false,
+    "txFrom": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51"
+   }
+  ],
+  "topLevelPrograms": [
+   "6JM5ERw7bT2mAirTthqBxox82NVtT9KVVWt3M6qJtPEM",
+   "proVF4pMXVaYqmy4NjniPh4pqKNfMmsihgd4wdkCX3u"
+  ]
+ },
+ {
+  "tx": "64nvjX4VVuCJJWTZ7Jw1qbZkj5j5N2jTXm4AYaQ67X9sFjy37M4mTfCCAYJ2C3PTQ8BfFk88Kb5gV8uqKW94uy7x",
+  "blockTime": 1797420662,
+  "user": "Dw4y3Sf7eeBsJUPXkHd3wQC14fiYhsTtaho9nPJ4VZRX",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "sell",
+  "mint": "4f7zwn4ddRc7ahPNk6q6N7kfb5em6Ltjq3A5RyibKoya",
+  "userTokenDelta": -1068166.1919260002,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "Dw4y3Sf7eeBsJUPXkHd3wQC14fiYhsTtaho9nPJ4VZRX"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "6JM5ERw7bT2mAirTthqBxox82NVtT9KVVWt3M6qJtPEM",
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ },
+ {
+  "tx": "2qH4xfzkRQF9j1jWd8eWm2AS6eY68m6gwxVLyAYJcbdBd1EUxLfLAF1UHjsoRbZZewZTAjyLHkZmnUwteXgFihyK",
+  "blockTime": 1797420744,
+  "user": "A5uBfkCyKT1hSTwUJebj8YcPKwH1KaDRYay19H35t5j7",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "sell",
+  "mint": "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump",
+  "userTokenDelta": -17118.170031,
+  "listedUnder": "feePayer",
+  "userList": [],
+  "feePayerList": [
+   {
+    "anomalous": false,
+    "txFrom": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51"
+   },
+   {
+    "anomalous": false,
+    "txFrom": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51"
+   }
+  ],
+  "topLevelPrograms": [
+   "6JM5ERw7bT2mAirTthqBxox82NVtT9KVVWt3M6qJtPEM",
+   "proVF4pMXVaYqmy4NjniPh4pqKNfMmsihgd4wdkCX3u"
+  ]
+ },
+ {
+  "tx": "463ukhNp9j7gi1u83bb3VfJFaQq4RyqoE2cEa5MJbfKYeWEdTsGJ81jAAvpGCXC3j3UztdvoJwCMTWTg7Xf4YyXF",
+  "blockTime": 1797420721,
+  "user": "CpCQJ2ma81Gr81LfpbtRFFz6N6pgmftAyNQHvjdDLLnX",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "side": "buy",
+  "mint": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
+  "userTokenDelta": 6175.156493,
+  "listedUnder": "user",
+  "userList": [
+   {
+    "anomalous": false,
+    "txFrom": "CpCQJ2ma81Gr81LfpbtRFFz6N6pgmftAyNQHvjdDLLnX"
+   }
+  ],
+  "feePayerList": [],
+  "topLevelPrograms": [
+   "6JM5ERw7bT2mAirTthqBxox82NVtT9KVVWt3M6qJtPEM",
+   "DF1ow4tspfHX9JwWJsAb9epbkA8hmpSEAtxXy1V27QBH"
+  ]
+ }
+]

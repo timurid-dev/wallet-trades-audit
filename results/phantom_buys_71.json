@@ -1,0 +1,1682 @@
+[
+ {
+  "wallet": "Cd8yCheH2rwJPhHjxhkTZDtcjxo1bjBinprBT64TSyhi",
+  "mint": "9cmXfuC26anZtH9AUWVzpUxU1UJ7PPogYxftYTepump",
+  "tx": "2VV8bFEBaxYacuednhL4fooUftYSZC1HjK7YTf2FhdmgRoiDFUzZneNmVD3mMLgkci1dHsbm9F1y6UZAiougWGoG",
+  "feePayer": "Cd8yCheH2rwJPhHjxhkTZDtcjxo1bjBinprBT64TSyhi",
+  "recordedBuyTxs": 6,
+  "recordedBought": 980.138203,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "9cmXfuC26anZtH9AUWVzpUxU1UJ7PPogYxftYTepump",
+    "txFromAddress": "Cd8yCheH2rwJPhHjxhkTZDtcjxo1bjBinprBT64TSyhi"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "8YdpwQwVm5vUd3dd44K27bZuf3xjB7JdStGkh8ZxqRXB",
+  "mint": "H72pex1VtfY2M7v2Tfk9D9PgvCocRuFN3owCveERSa4s",
+  "tx": "DnTzpWitzc32zQCfSUwwqboPT38AXb38TiDeiNheyYL8C8ftvKw5JitAmCT1LZQMSKGd3MFccjvQSgw2jgjG5Ei",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "recordedBuyTxs": 2,
+  "recordedBought": 22044.694803,
+  "receivedOnchain": 10807.851128,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "H72pex1VtfY2M7v2Tfk9D9PgvCocRuFN3owCveERSa4s",
+    "txFromAddress": "8YdpwQwVm5vUd3dd44K27bZuf3xjB7JdStGkh8ZxqRXB"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "GS4vF8Tm8b5AdwhQaYBrG2aKTLtS7Tgrq8wDN6ZQZWHW",
+  "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+  "tx": "5fcLqrAsxYLndQDeRigGJiRYvfZQDC16UGCaZAVyZWAZqVL8kTLBaUknZKYbxtN84bh3qtQvS8we4MV1PVcTSHBS",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "recordedBuyTxs": 1,
+  "recordedBought": 6.980584,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+    "txFromAddress": "GS4vF8Tm8b5AdwhQaYBrG2aKTLtS7Tgrq8wDN6ZQZWHW"
+   },
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "Wb33GwzjQLvvVhV2XB3YonQZQFM9zhXiU7AZB931Uts",
+    "toToken": "So11111111111111111111111111111111111111112",
+    "txFromAddress": "GS4vF8Tm8b5AdwhQaYBrG2aKTLtS7Tgrq8wDN6ZQZWHW"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "Cd8yCheH2rwJPhHjxhkTZDtcjxo1bjBinprBT64TSyhi",
+  "mint": "519AMDtBqCpVk8CTYCg2i9kJQH62ZSkT5Uvfn71Upump",
+  "tx": "4qbtfh9sWCj3hboRY6XV6xh8joVHbZSk4g5QEFfkVzxyLwu9ZHWvD6S3fa6VMGV7pX79Wb1522mGmNLp4iw6SkUj",
+  "feePayer": "Cd8yCheH2rwJPhHjxhkTZDtcjxo1bjBinprBT64TSyhi",
+  "recordedBuyTxs": 2,
+  "recordedBought": 9412.953106,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "519AMDtBqCpVk8CTYCg2i9kJQH62ZSkT5Uvfn71Upump",
+    "txFromAddress": "Cd8yCheH2rwJPhHjxhkTZDtcjxo1bjBinprBT64TSyhi"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "BTLN4To54jU7MDcgfJtuZ7AY83rpCwyFr7TCxRsxcUTX",
+  "mint": "DoGEV7LASBkQbibMc5k5vKnTZoMg423GpJ5QtJEGfm7R",
+  "tx": "2fAA4fRGWciQ2rdaoG81L47pQMCWhakp1AiRp9be8emcfSBDdAoUYWpbrS3nSPUpJkVarVX9NbYr3PqAd5XhkMw3",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "recordedBuyTxs": 1,
+  "recordedBought": 7.3879245800000035,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "DoGEV7LASBkQbibMc5k5vKnTZoMg423GpJ5QtJEGfm7R",
+    "toToken": "So11111111111111111111111111111111111111112",
+    "txFromAddress": "BTLN4To54jU7MDcgfJtuZ7AY83rpCwyFr7TCxRsxcUTX"
+   },
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "Ch5CybJCN6vgT4Mi751r5nHMqE6chaKMihHhiUyKAtiA",
+    "toToken": "DoGEV7LASBkQbibMc5k5vKnTZoMg423GpJ5QtJEGfm7R",
+    "txFromAddress": "BTLN4To54jU7MDcgfJtuZ7AY83rpCwyFr7TCxRsxcUTX"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "CKGG9D6PKfZwLLoSgLpq6a1dx5NRVEsQa5J7sFdwGCoX",
+  "mint": "2G7ywVNdtLXvSnGKGFkZ38SS4bh58SQSnVGWBeUGv28q",
+  "tx": "67hDy5uz3hxw8JgfwiTFH7XkVnVetXtvPBPdzt8Q6N9ciKvPG6iFauSHqkTHFhYPntJhfo21CnqhWfr6PAUnxNaF",
+  "feePayer": "CKGG9D6PKfZwLLoSgLpq6a1dx5NRVEsQa5J7sFdwGCoX",
+  "recordedBuyTxs": 8,
+  "recordedBought": 2991.263494,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "2G7ywVNdtLXvSnGKGFkZ38SS4bh58SQSnVGWBeUGv28q",
+    "txFromAddress": "CKGG9D6PKfZwLLoSgLpq6a1dx5NRVEsQa5J7sFdwGCoX"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "AmqsBo8ETB4w3JRNuAtQvoc5f79hvNpP6FCtQkN1iMHC",
+  "mint": "CEQnejxG1FPzMS6UiLbcxNiMKrZM3x6GTZucpJoSeByy",
+  "tx": "4P9MecRCeL46MQZbtmv6TASDbNPU65Uw8HdnvDDPXxWiz15b7cD56JuiZfPMPpZJYoBsytdvZ8JkJjsbGCKw8ufX",
+  "feePayer": "AmqsBo8ETB4w3JRNuAtQvoc5f79hvNpP6FCtQkN1iMHC",
+  "recordedBuyTxs": 9,
+  "recordedBought": 0.024670999999999995,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "CEQnejxG1FPzMS6UiLbcxNiMKrZM3x6GTZucpJoSeByy",
+    "toToken": "3c9vDMguobhdAkZj6Cm9XRW8RM4Wy1S58Av5ZEoKcRxu",
+    "txFromAddress": "AmqsBo8ETB4w3JRNuAtQvoc5f79hvNpP6FCtQkN1iMHC"
+   },
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "toToken": "CEQnejxG1FPzMS6UiLbcxNiMKrZM3x6GTZucpJoSeByy",
+    "txFromAddress": "AmqsBo8ETB4w3JRNuAtQvoc5f79hvNpP6FCtQkN1iMHC"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "BXB1smq2w4qqoLVGtCZkPArwPaP1bSZfzj9rRv5LyBa7",
+  "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+  "tx": "3eggEvmAaRBxYiRAZxN2mawyHL3VxMKinqVpq8fQ7FgD531aFvCWvm7BPACfzuacoNR1pqyZjgDyi3GSwiwMQaRS",
+  "feePayer": "BXB1smq2w4qqoLVGtCZkPArwPaP1bSZfzj9rRv5LyBa7",
+  "recordedBuyTxs": 2,
+  "recordedBought": 187.619262,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+    "txFromAddress": "BXB1smq2w4qqoLVGtCZkPArwPaP1bSZfzj9rRv5LyBa7"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "ChW3HjqMPjV3jkdAXXcXMXkXQyhNrU5DLQ8bqxpSxJew",
+  "mint": "2D88NTW3ND7gGYRXpZvsD9jkYn9yN3Qm8CVyprHLpump",
+  "tx": "zemoWhcCHpMZ1sCj1un1DDMbLkXcZMwUE8GR2xiXZY1MC155az3dzVMQYayDDwofnVJKqjpQFniBiSGB5CJfJfp",
+  "feePayer": "ChW3HjqMPjV3jkdAXXcXMXkXQyhNrU5DLQ8bqxpSxJew",
+  "recordedBuyTxs": 1,
+  "recordedBought": 41663.125999,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "2D88NTW3ND7gGYRXpZvsD9jkYn9yN3Qm8CVyprHLpump",
+    "txFromAddress": "ChW3HjqMPjV3jkdAXXcXMXkXQyhNrU5DLQ8bqxpSxJew"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "4U1YaWLS3rY41s7EhAAZTWHVFu6fEyJQtjetSXPjteTo",
+  "mint": "519AMDtBqCpVk8CTYCg2i9kJQH62ZSkT5Uvfn71Upump",
+  "tx": "Mq7dk2qrjVNfCko8EZspVENig46BGXv6EYE2WmLxc6vCNtbjbJnhTwV3DZVtZbXi5vTpuNyNo7uaffyqfyiCsYw",
+  "feePayer": "4U1YaWLS3rY41s7EhAAZTWHVFu6fEyJQtjetSXPjteTo",
+  "recordedBuyTxs": 2,
+  "recordedBought": 1044.435761,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "519AMDtBqCpVk8CTYCg2i9kJQH62ZSkT5Uvfn71Upump",
+    "txFromAddress": "4U1YaWLS3rY41s7EhAAZTWHVFu6fEyJQtjetSXPjteTo"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "8YdpwQwVm5vUd3dd44K27bZuf3xjB7JdStGkh8ZxqRXB",
+  "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+  "tx": "zYBtq9TMDL4o2q9pKf4YDTC1GiC9GU2Kcx4LGbskJM9Z5QMQzqRXybnkZ8kToRT2D6n2HfzbrxnhwbPCmNUAyBt",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "recordedBuyTxs": 1,
+  "recordedBought": 14.08333,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw",
+    "txFromAddress": "8YdpwQwVm5vUd3dd44K27bZuf3xjB7JdStGkh8ZxqRXB"
+   },
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "toToken": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+    "txFromAddress": "8YdpwQwVm5vUd3dd44K27bZuf3xjB7JdStGkh8ZxqRXB"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "ExnF1p1iVo6T75LN1bahj5Q6b7kZrp1QRfNMLAsgyy7f",
+  "mint": "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump",
+  "tx": "3qwSa7DFBiHc3vxw8ZBKSDTzaDu5sjWHv4xwvsVEtUZTTG4QzCMPVLFHQ6wEWVm7AxYti2pW9siBPRz67btRq2Ls",
+  "feePayer": "ExnF1p1iVo6T75LN1bahj5Q6b7kZrp1QRfNMLAsgyy7f",
+  "recordedBuyTxs": 7,
+  "recordedBought": 52.00119900000007,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump",
+    "toToken": "49BaKxy9HRiKdWfrWD399AixL2RN6mcxAWYquzVUpump",
+    "txFromAddress": "ExnF1p1iVo6T75LN1bahj5Q6b7kZrp1QRfNMLAsgyy7f"
+   },
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump",
+    "txFromAddress": "ExnF1p1iVo6T75LN1bahj5Q6b7kZrp1QRfNMLAsgyy7f"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "GrwLaAKD7Sp8un7RShpr87MaCvkCBpGwvrjas6AmFiMU",
+  "mint": "FL3LnVeZTtn7uvcpytRLyAYsqUJtznskjdE4p1HSpump",
+  "tx": "4T7UkW89QNZp8o4twDUEf7JEKwZMZm7DwHNVe55GsMQbT29ShaB5sMGmoYgubDBhH8gud5WUEPXgViHdK1ez9eJE",
+  "feePayer": "GrwLaAKD7Sp8un7RShpr87MaCvkCBpGwvrjas6AmFiMU",
+  "recordedBuyTxs": 1,
+  "recordedBought": 123953.756098,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "FL3LnVeZTtn7uvcpytRLyAYsqUJtznskjdE4p1HSpump",
+    "txFromAddress": "GrwLaAKD7Sp8un7RShpr87MaCvkCBpGwvrjas6AmFiMU"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "9NS4SmFiohnEzFNWNxMg6LuxYMzHuk4fh9fMDUsEEoyy",
+  "mint": "G9ZMir6uh66Y7viPkXAy7myA9jjE4T1YgheVUmGDpump",
+  "tx": "4E6i6yJzFkjxie79ySf72eZGPLc21yrSbWno1v4gKrtcsuGPTKTSDumPvfzZe2eLMEV1zgsq7RGnoppjDH9H1z9w",
+  "feePayer": "9NS4SmFiohnEzFNWNxMg6LuxYMzHuk4fh9fMDUsEEoyy",
+  "recordedBuyTxs": 5,
+  "recordedBought": 553074.729723,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "toToken": "G9ZMir6uh66Y7viPkXAy7myA9jjE4T1YgheVUmGDpump",
+    "txFromAddress": "9NS4SmFiohnEzFNWNxMg6LuxYMzHuk4fh9fMDUsEEoyy"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "AmqsBo8ETB4w3JRNuAtQvoc5f79hvNpP6FCtQkN1iMHC",
+  "mint": "DJTu7vi8norVzdVAffgvb39VP7wjKeTsgaMBJrzfxvoF",
+  "tx": "2kQ9UHnUDoYRs5MMMM6dXjc3sYGiLeHAq9eBsVKXBertCXpxhHtgpbAtKQ7YX1ZLm4dSr6Gy7Kkxrx5Zi9x5acSi",
+  "feePayer": "AmqsBo8ETB4w3JRNuAtQvoc5f79hvNpP6FCtQkN1iMHC",
+  "recordedBuyTxs": 1,
+  "recordedBought": 0.018432000000000226,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "DJTu7vi8norVzdVAffgvb39VP7wjKeTsgaMBJrzfxvoF",
+    "toToken": "So11111111111111111111111111111111111111112",
+    "txFromAddress": "AmqsBo8ETB4w3JRNuAtQvoc5f79hvNpP6FCtQkN1iMHC"
+   },
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "DJTu7vi8norVzdVAffgvb39VP7wjKeTsgaMBJrzfxvoF",
+    "toToken": "So11111111111111111111111111111111111111112",
+    "txFromAddress": "AmqsBo8ETB4w3JRNuAtQvoc5f79hvNpP6FCtQkN1iMHC"
+   },
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "BsrGTd3giUDeZHs31sQUChx9nm6otziqwGBmjfZXbjgR",
+    "toToken": "DJTu7vi8norVzdVAffgvb39VP7wjKeTsgaMBJrzfxvoF",
+    "txFromAddress": "AmqsBo8ETB4w3JRNuAtQvoc5f79hvNpP6FCtQkN1iMHC"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "HxHLg2iqdarkKnVQKBCq1oUjTeMagdr3o5njmGt7mpEh",
+  "mint": "C5xph2yL6gMdxmuLGxJBkGpmuDFfyi5fqkBNhvL6pump",
+  "tx": "3A8QAoJR2BV3EtrVd1AC5kabsHGoQkA221yPXvjwXnASB3mcyhEDqHzprwpcSeu79Z2adzwzE6S98W2gmdVqitXd",
+  "feePayer": "HxHLg2iqdarkKnVQKBCq1oUjTeMagdr3o5njmGt7mpEh",
+  "recordedBuyTxs": 72,
+  "recordedBought": 2452034.128364,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "C5xph2yL6gMdxmuLGxJBkGpmuDFfyi5fqkBNhvL6pump",
+    "txFromAddress": "HxHLg2iqdarkKnVQKBCq1oUjTeMagdr3o5njmGt7mpEh"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "94EGktKsszgqLDbByQxNgroHJQ6AmHYDJBNRsLtN33Lb",
+  "mint": "ERs7y4nMGLFVmHcXyDxiS7iDKpp4jWHz2VUuE2gxpump",
+  "tx": "2NNT1Dspcnm2eESGWeUi6pGD5ViVcwboFP8DhkbTGZv9YA5QVYuDj7yPzUtnVSNxAK9ALZApTEF15YuWRaiwTgQ5",
+  "feePayer": "94EGktKsszgqLDbByQxNgroHJQ6AmHYDJBNRsLtN33Lb",
+  "recordedBuyTxs": 2,
+  "recordedBought": 146.59375800000043,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "ERs7y4nMGLFVmHcXyDxiS7iDKpp4jWHz2VUuE2gxpump",
+    "toToken": "2Pa7oFsNepBkugoV6Jjouu8yJdhCZzUSgK77xdtupump",
+    "txFromAddress": "94EGktKsszgqLDbByQxNgroHJQ6AmHYDJBNRsLtN33Lb"
+   },
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "ERs7y4nMGLFVmHcXyDxiS7iDKpp4jWHz2VUuE2gxpump",
+    "txFromAddress": "94EGktKsszgqLDbByQxNgroHJQ6AmHYDJBNRsLtN33Lb"
+   },
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "9hbzrGcuBBjqFhDgHzjF9jGPjWHZV6nRwjDeS38ypump",
+    "toToken": "So11111111111111111111111111111111111111112",
+    "txFromAddress": "94EGktKsszgqLDbByQxNgroHJQ6AmHYDJBNRsLtN33Lb"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "4z8EtiFqCPiHbpNz8k392Xsu5uZSRY9XQWuiZrp7eEbw",
+  "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+  "tx": "2F7JREGoeCD38U7MLNPtNWmDRHMScYDwTQZ4TTZiwHnCyg9ermpaPPDRwPP7cHxX8ifTWPUCECLK5g1oCjteaVWn",
+  "feePayer": "4z8EtiFqCPiHbpNz8k392Xsu5uZSRY9XQWuiZrp7eEbw",
+  "recordedBuyTxs": 15,
+  "recordedBought": 0.012311099999999985,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+    "toToken": "49UovEPX1UMxbSczxHjTzXpxE1aZY9dBq59PJuPqpump",
+    "txFromAddress": "4z8EtiFqCPiHbpNz8k392Xsu5uZSRY9XQWuiZrp7eEbw"
+   },
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+    "txFromAddress": "4z8EtiFqCPiHbpNz8k392Xsu5uZSRY9XQWuiZrp7eEbw"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "7kywmmfa2BKnqhQw9gDKSnbd8KM4Dh9XiyKJX2RdY1Cm",
+  "mint": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+  "tx": "3C3Fa87Me3Has851TbBoqtZvNYnbzxS14G6ftziumw9ZnQAmT6tFMWdaRkLQZGLbhWKuhv2VCnTRrwMnfv1qt1u",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "recordedBuyTxs": 4,
+  "recordedBought": 0.6876330000000002,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump",
+    "toToken": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+    "txFromAddress": "7kywmmfa2BKnqhQw9gDKSnbd8KM4Dh9XiyKJX2RdY1Cm"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "E6nB9Njz41K5UQDSn1X3Vq3qCa9hUYKmbptvqWSCTEqb",
+  "mint": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+  "tx": "4WDjBHT3FPMku9JjSg5n691JavU5uigjpzznZZHyeQmGMPNoRdqnwd4pde8ji46SHP3WLQLe7uX7RgtKtkNC7j1c",
+  "feePayer": "E6nB9Njz41K5UQDSn1X3Vq3qCa9hUYKmbptvqWSCTEqb",
+  "recordedBuyTxs": 8,
+  "recordedBought": 17788.715718,
+  "receivedOnchain": 8542.402367,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "toToken": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+    "txFromAddress": "E6nB9Njz41K5UQDSn1X3Vq3qCa9hUYKmbptvqWSCTEqb"
+   },
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+    "toToken": "So11111111111111111111111111111111111111112",
+    "txFromAddress": "E6nB9Njz41K5UQDSn1X3Vq3qCa9hUYKmbptvqWSCTEqb"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "HqLFk54WyNcjY1b7WDt2wRNi8Ft8mPuuz6btBA68a26x",
+  "mint": "7GUnr7krtQhJwd6ASY2VUprd9t4c64zcgCsjdmZepump",
+  "tx": "3kBnyQPE9CziivfdL6vNFWG3PUNaAQWNyrFsYt56nAG4gP5YwWqZmGc2DyTUU7Sjjm6vXfGq67w7sGhBej9Z5Hvg",
+  "feePayer": "HqLFk54WyNcjY1b7WDt2wRNi8Ft8mPuuz6btBA68a26x",
+  "recordedBuyTxs": 1,
+  "recordedBought": 5954.763898,
+  "receivedOnchain": 1e-06,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "7GUnr7krtQhJwd6ASY2VUprd9t4c64zcgCsjdmZepump",
+    "txFromAddress": "HqLFk54WyNcjY1b7WDt2wRNi8Ft8mPuuz6btBA68a26x"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "GrwLaAKD7Sp8un7RShpr87MaCvkCBpGwvrjas6AmFiMU",
+  "mint": "3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump",
+  "tx": "4MRHjkZ7HpJqPSAkUSRMpCSLxXbbxP62S8wyou45BTF927pB3eScDveh1PMPAyZ1a2H1gjeaccW9AGYe5TcEDhiF",
+  "feePayer": "GrwLaAKD7Sp8un7RShpr87MaCvkCBpGwvrjas6AmFiMU",
+  "recordedBuyTxs": 4,
+  "recordedBought": 577.716058,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "Xsv9hRk1z5ystj9MhnA7Lq4vjSsLwzL2nxrwmwtD3re",
+    "toToken": "3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump",
+    "txFromAddress": "GrwLaAKD7Sp8un7RShpr87MaCvkCBpGwvrjas6AmFiMU"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "A2qvLF8dGUKSEs4AwVykuu9EVt8gEhHJ597U53gM18GE",
+  "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+  "tx": "5QSGzEBR1E1KRr6cPeP9PyPRAtcHFWshyt1HnrMskBoS5mHnb365DbNdxnNiyuYHBR7GxkERwHVELvJ4FfJFFx5v",
+  "feePayer": "A2qvLF8dGUKSEs4AwVykuu9EVt8gEhHJ597U53gM18GE",
+  "recordedBuyTxs": 1,
+  "recordedBought": 0.26843322,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR",
+    "toToken": "So11111111111111111111111111111111111111112",
+    "txFromAddress": "A2qvLF8dGUKSEs4AwVykuu9EVt8gEhHJ597U53gM18GE"
+   },
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR",
+    "toToken": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+    "txFromAddress": "A2qvLF8dGUKSEs4AwVykuu9EVt8gEhHJ597U53gM18GE"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "BxWokqxPCVZ2KocBixdMdRjYiW9nDLiyCygVJ72dZAzn",
+  "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+  "tx": "4RohBQ1tYnysMFvN3qXStsNw4WiJfLck3yeaWpYPaqp5Aem7cErUWgz2odmejN3nfd2SFLLVjsAWXn14Z95J12i8",
+  "feePayer": "BxWokqxPCVZ2KocBixdMdRjYiW9nDLiyCygVJ72dZAzn",
+  "recordedBuyTxs": 4,
+  "recordedBought": 0.027846179999999943,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+    "toToken": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "txFromAddress": "BxWokqxPCVZ2KocBixdMdRjYiW9nDLiyCygVJ72dZAzn"
+   },
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "Efw4Z5hQUmoVZbiMuF5NH3EcW73BgsSby4V5r3PApump",
+    "toToken": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+    "txFromAddress": "BxWokqxPCVZ2KocBixdMdRjYiW9nDLiyCygVJ72dZAzn"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "DtrF75zzLE6ndmDwpWepSn8m9iJ8B6GMW46ugJfsC3qw",
+  "mint": "HTmQz7My6MehV7bjhJ6jde8nDND1yvsz68d24LP7YgUQ",
+  "tx": "4f2vKNT6gyvSq6aWnRAjpwQ9WWD2TQDCWH9CZ51qPxp7wN6geWzvT11ANEV3Ngzfu1KxxRxresMABcAeJ3CWNTLP",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "recordedBuyTxs": 1,
+  "recordedBought": 51.0515190000001,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "HTmQz7My6MehV7bjhJ6jde8nDND1yvsz68d24LP7YgUQ",
+    "toToken": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "txFromAddress": "DtrF75zzLE6ndmDwpWepSn8m9iJ8B6GMW46ugJfsC3qw"
+   },
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "7nTAA8U8kAD7t8Z1W9g6DXNTfMf4YYg2PzV9PiNRWaas",
+    "toToken": "HTmQz7My6MehV7bjhJ6jde8nDND1yvsz68d24LP7YgUQ",
+    "txFromAddress": "DtrF75zzLE6ndmDwpWepSn8m9iJ8B6GMW46ugJfsC3qw"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "4U1YaWLS3rY41s7EhAAZTWHVFu6fEyJQtjetSXPjteTo",
+  "mint": "Eyo1o3QYKQwdvP6UtK9dQLTZj2BBtoJdN4tMWB2Dpump",
+  "tx": "2kWNsQu91i6gWKWCAhDpeXhkWw6zoiCktieqBbC2VaAZTmrJReNDVQqddqaqmuaSvtVFVFDD2jrWte65K48sjUG8",
+  "feePayer": "4U1YaWLS3rY41s7EhAAZTWHVFu6fEyJQtjetSXPjteTo",
+  "recordedBuyTxs": 9,
+  "recordedBought": 4604671.145517,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "Eyo1o3QYKQwdvP6UtK9dQLTZj2BBtoJdN4tMWB2Dpump",
+    "txFromAddress": "4U1YaWLS3rY41s7EhAAZTWHVFu6fEyJQtjetSXPjteTo"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "9TFHNR5UTTvZrFVYHNq5ozUC6nKuthgCExxpE1hjh4t3",
+  "mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+  "tx": "49npbcyGa9KfncjNDYw6X2KMD49cENDnP7ZjC9rPhorGGMQgPbTuQFiBBciHVqNyVTHmhzDrUixYdLfdGcF8AKfL",
+  "feePayer": "9TFHNR5UTTvZrFVYHNq5ozUC6nKuthgCExxpE1hjh4t3",
+  "recordedBuyTxs": 23,
+  "recordedBought": 0.0070063799999999996,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump",
+    "toToken": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+    "txFromAddress": "9TFHNR5UTTvZrFVYHNq5ozUC6nKuthgCExxpE1hjh4t3"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "AfT2GiR3ywspMqMfEBJyPAQHuSHy4oQ5MRyLhyWcrcGH",
+  "mint": "Xsv9hRk1z5ystj9MhnA7Lq4vjSsLwzL2nxrwmwtD3re",
+  "tx": "oe2hFkrZtFkwSnru2N3Y6MkKuT3QidMtQCGi1gDPqxUZnriL23Xfswb87EcQiqaoADbCqiRudB5cRoJmzWvgjwN",
+  "feePayer": "AfT2GiR3ywspMqMfEBJyPAQHuSHy4oQ5MRyLhyWcrcGH",
+  "recordedBuyTxs": 4,
+  "recordedBought": 0.014579039999999932,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "Xsv9hRk1z5ystj9MhnA7Lq4vjSsLwzL2nxrwmwtD3re",
+    "toToken": "3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump",
+    "txFromAddress": "AfT2GiR3ywspMqMfEBJyPAQHuSHy4oQ5MRyLhyWcrcGH"
+   },
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "toToken": "Xsv9hRk1z5ystj9MhnA7Lq4vjSsLwzL2nxrwmwtD3re",
+    "txFromAddress": "AfT2GiR3ywspMqMfEBJyPAQHuSHy4oQ5MRyLhyWcrcGH"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "AuwynYZzmr5kfHfHCx8QrUyzMfyCxtPkh6paVCDJeahG",
+  "mint": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+  "tx": "rQ5UXVhwfuEUjURPQtWbFPwKfSuhSw5jvPT4XGky8CJ4HxbSswjAQzA2vVBw9iDYZFCEiAnSpCotEPbeLyLGVhy",
+  "feePayer": "AuwynYZzmr5kfHfHCx8QrUyzMfyCxtPkh6paVCDJeahG",
+  "recordedBuyTxs": 1,
+  "recordedBought": 75.80450999999994,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump",
+    "txFromAddress": "AuwynYZzmr5kfHfHCx8QrUyzMfyCxtPkh6paVCDJeahG"
+   },
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "ApBb3hqF26UabapeUhxoxWmxzKxM2D1gjUAyaNLupump",
+    "toToken": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+    "txFromAddress": "AuwynYZzmr5kfHfHCx8QrUyzMfyCxtPkh6paVCDJeahG"
+   },
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+    "toToken": "So11111111111111111111111111111111111111112",
+    "txFromAddress": "AuwynYZzmr5kfHfHCx8QrUyzMfyCxtPkh6paVCDJeahG"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "4hBrUpsi1Acqr6XeQA6oZQozqa3ESfezkvjsZCxprnVJ",
+  "mint": "NQ5hSuXQZrbnrwcDVk2qN73njjd3E3v3badYHnj5thF",
+  "tx": "YTM6UX5EJds1MQKa7zHmLAEZB7r4zWvRfJWN6srFHydEFsSbWwmKNBt9D2kJBUhQSL6jybthZJiLVBkSHXvpdgw",
+  "feePayer": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
+  "recordedBuyTxs": 2,
+  "recordedBought": 0.7891200000000005,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "NQ5hSuXQZrbnrwcDVk2qN73njjd3E3v3badYHnj5thF",
+    "toToken": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "txFromAddress": "4hBrUpsi1Acqr6XeQA6oZQozqa3ESfezkvjsZCxprnVJ"
+   },
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "3tsNWogHJfJb9AQm9LyrbPXaqR5DcZJFMbNqmVVYpump",
+    "toToken": "NQ5hSuXQZrbnrwcDVk2qN73njjd3E3v3badYHnj5thF",
+    "txFromAddress": "4hBrUpsi1Acqr6XeQA6oZQozqa3ESfezkvjsZCxprnVJ"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "Bpeb8Z4zg2osfaNddy4FyPGFLYPXPowcfFzYK1JtyzH6",
+  "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+  "tx": "3TXE6HvMdEjrWH4WJoSSBFpeg5tNoMcHi39eqtbYY9SjDW4czEvpPtzhzW8gq3kASZZiq3ahG7uzZGwuDaraUMY8",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "recordedBuyTxs": 1,
+  "recordedBought": 84.090123,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+    "txFromAddress": "Bpeb8Z4zg2osfaNddy4FyPGFLYPXPowcfFzYK1JtyzH6"
+   },
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "SNAPcESrvnH8yUdgeMF6xm1hym9b6hW6s8YeqeHdZFz",
+    "toToken": "So11111111111111111111111111111111111111112",
+    "txFromAddress": "Bpeb8Z4zg2osfaNddy4FyPGFLYPXPowcfFzYK1JtyzH6"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "BxWokqxPCVZ2KocBixdMdRjYiW9nDLiyCygVJ72dZAzn",
+  "mint": "Xs7ZdzSHLU9ftNJsii5fCeJhoRWSC32SQGzGQtePxNu",
+  "tx": "4bUP3sdqJjENNKPCWPppvpUUbFbtSMJQpPq4HAXXFjPp2EFkDnqAH3PGU4CeoNy1kUSeQJ7cgzw42u44CAn2afGn",
+  "feePayer": "BxWokqxPCVZ2KocBixdMdRjYiW9nDLiyCygVJ72dZAzn",
+  "recordedBuyTxs": 2,
+  "recordedBought": 0.002489169999999985,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "Xs7ZdzSHLU9ftNJsii5fCeJhoRWSC32SQGzGQtePxNu",
+    "toToken": "5WYzAzZmAvoiCGksnspDcYKWDtKZYdw2yj1ERCukrMux",
+    "txFromAddress": "BxWokqxPCVZ2KocBixdMdRjYiW9nDLiyCygVJ72dZAzn"
+   },
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "Xs7ZdzSHLU9ftNJsii5fCeJhoRWSC32SQGzGQtePxNu",
+    "txFromAddress": "BxWokqxPCVZ2KocBixdMdRjYiW9nDLiyCygVJ72dZAzn"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "GRJbGo7oHd6fRuSPV4z93j7aYuY8pNd9WD8M5uGviY3i",
+  "mint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+  "tx": "5sUfvt4PrMszn1N3CdyS6T3oCr9sEkeC3XRVKKaTaRdAitLHuf3pGjFuE6nRDSANh3yR76yg2YUQGKP3DXjE7MpM",
+  "feePayer": "GRJbGo7oHd6fRuSPV4z93j7aYuY8pNd9WD8M5uGviY3i",
+  "recordedBuyTxs": 4,
+  "recordedBought": 12006.272141,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "GWTP6M5bxhaJ1k2Kxvf8hhYaHE6jZMhh4cKzFuCpnc83",
+    "toToken": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+    "txFromAddress": "GRJbGo7oHd6fRuSPV4z93j7aYuY8pNd9WD8M5uGviY3i"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "Diz54GnvcoX3F9oJbJhR84vutWzNwif1jomvT31wktk6",
+  "mint": "BPxxfRCXkUVhig4HS1Lh7kZqV6SPJhzfEk4x6fVBjPCy",
+  "tx": "3HRXuQ7FJGQsMhRyj9vu9DmJKLcP2pwf61RJhjLf9NAGA1edCUVDsqnwc9iZHGpiFyMK1RC9ZFKMbAQ3cQGUAGYs",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "recordedBuyTxs": 4,
+  "recordedBought": 2.074549777999995,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "BPxxfRCXkUVhig4HS1Lh7kZqV6SPJhzfEk4x6fVBjPCy",
+    "toToken": "2t5mvibJVt86VE3q1km3u3oP4RVbyguvy69e8M9gpump",
+    "txFromAddress": "Diz54GnvcoX3F9oJbJhR84vutWzNwif1jomvT31wktk6"
+   },
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "toToken": "BPxxfRCXkUVhig4HS1Lh7kZqV6SPJhzfEk4x6fVBjPCy",
+    "txFromAddress": "Diz54GnvcoX3F9oJbJhR84vutWzNwif1jomvT31wktk6"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "94EGktKsszgqLDbByQxNgroHJQ6AmHYDJBNRsLtN33Lb",
+  "mint": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
+  "tx": "52bdNkXnxLnVhnr8xDeZn2Xs7kAMNNR12gXd9JuU9tbRSkqm9GW6ovjptANwE9E7oASx5pJNJB5Fj7ZuAHxNMsMn",
+  "feePayer": "94EGktKsszgqLDbByQxNgroHJQ6AmHYDJBNRsLtN33Lb",
+  "recordedBuyTxs": 2,
+  "recordedBought": 15.54879,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
+    "txFromAddress": "94EGktKsszgqLDbByQxNgroHJQ6AmHYDJBNRsLtN33Lb"
+   },
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "ERs7y4nMGLFVmHcXyDxiS7iDKpp4jWHz2VUuE2gxpump",
+    "toToken": "So11111111111111111111111111111111111111112",
+    "txFromAddress": "94EGktKsszgqLDbByQxNgroHJQ6AmHYDJBNRsLtN33Lb"
+   },
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "2Pa7oFsNepBkugoV6Jjouu8yJdhCZzUSgK77xdtupump",
+    "toToken": "ERs7y4nMGLFVmHcXyDxiS7iDKpp4jWHz2VUuE2gxpump",
+    "txFromAddress": "94EGktKsszgqLDbByQxNgroHJQ6AmHYDJBNRsLtN33Lb"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "rJqt3rwnTr16ch32aPfERWFvzj5LPFqaf3EWNPt7ZNW",
+  "mint": "DoGEV7LASBkQbibMc5k5vKnTZoMg423GpJ5QtJEGfm7R",
+  "tx": "4hbCDSdzXZcKkBm5hLz1fSsJh5LPjYxyPfSNN59k3qVn5xVAedr4B8CGQ25CqgWw44rfk1AzafvfuCsY5rhH7Fq6",
+  "feePayer": "rJqt3rwnTr16ch32aPfERWFvzj5LPFqaf3EWNPt7ZNW",
+  "recordedBuyTxs": 2,
+  "recordedBought": 1.1647250500000013,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "DoGEV7LASBkQbibMc5k5vKnTZoMg423GpJ5QtJEGfm7R",
+    "toToken": "9G1M7BHLufXsJFfogC92dfNVSivYFC2hdSv4iotkpump",
+    "txFromAddress": "rJqt3rwnTr16ch32aPfERWFvzj5LPFqaf3EWNPt7ZNW"
+   },
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "DoGEV7LASBkQbibMc5k5vKnTZoMg423GpJ5QtJEGfm7R",
+    "txFromAddress": "rJqt3rwnTr16ch32aPfERWFvzj5LPFqaf3EWNPt7ZNW"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "3dfdsU4SMbDhfukKbojKk1mrS27yShvoa6WZoXbYxtQt",
+  "mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+  "tx": "5q3VXSzARvAHq4RsUu3s9eaRgpSiueLW5JUXqaMTQDtKP9aF83RQmXGr1zChJnhjzy4VxaoeEqC2sd5Rf82P4eH2",
+  "feePayer": "3dfdsU4SMbDhfukKbojKk1mrS27yShvoa6WZoXbYxtQt",
+  "recordedBuyTxs": 14,
+  "recordedBought": 0.0016895,
+  "receivedOnchain": 3.000000000000003e-08,
+  "walletList": [
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+    "toToken": "So11111111111111111111111111111111111111112",
+    "txFromAddress": "3dfdsU4SMbDhfukKbojKk1mrS27yShvoa6WZoXbYxtQt"
+   },
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "831YbhYXTWL8veHVeFqzcaQzKMviVEuHrfXACwjNETCH",
+    "toToken": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+    "txFromAddress": "3dfdsU4SMbDhfukKbojKk1mrS27yShvoa6WZoXbYxtQt"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "5W7vz673ddp4frUJ5hSFhDcgKTtCaFXyKYoyrV4vakKF",
+  "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+  "tx": "hpDziBrfwHW9iDtKx9Hvk9f8gszn86EyPyCQR1xsxERCDj8ALFJkmC51wVp8qQfAHWYF116dvDwqwbxwA1fxQM6",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "recordedBuyTxs": 1,
+  "recordedBought": 0.008173,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "toToken": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+    "txFromAddress": "5W7vz673ddp4frUJ5hSFhDcgKTtCaFXyKYoyrV4vakKF"
+   }
+  ],
+  "feePayerList": [
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+    "toToken": "HuAXPyDWDaMYFKuwQHpqL1oPnj93zdzWmtvFGzCeCUa7",
+    "txFromAddress": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51"
+   }
+  ]
+ },
+ {
+  "wallet": "4hBrUpsi1Acqr6XeQA6oZQozqa3ESfezkvjsZCxprnVJ",
+  "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+  "tx": "GmwcPFDvjgTLwCawCGgnUcDfSmqGx1G2ymP74rBVqMcBndfXP75r3aSAqFeFNzkB7W12EGS6ijjtdXuoud9e5HL",
+  "feePayer": "4hBrUpsi1Acqr6XeQA6oZQozqa3ESfezkvjsZCxprnVJ",
+  "recordedBuyTxs": 9,
+  "recordedBought": 295802.195519,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "toToken": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+    "txFromAddress": "4hBrUpsi1Acqr6XeQA6oZQozqa3ESfezkvjsZCxprnVJ"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "4hBrUpsi1Acqr6XeQA6oZQozqa3ESfezkvjsZCxprnVJ",
+  "mint": "Pre2ce4UVGe12icCHmg8Q1DLg2pYoQ6688ewYB1dnFZ",
+  "tx": "PMMf53qJhbtQHgDoMaU23Y6kNmgzdbV82H4fo5N4qtXooLaKjBnErwgpMD13SXBMkcnssB7mDNJ7eS84VERXg8g",
+  "feePayer": "4hBrUpsi1Acqr6XeQA6oZQozqa3ESfezkvjsZCxprnVJ",
+  "recordedBuyTxs": 1,
+  "recordedBought": 0.017626739000000002,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "toToken": "So11111111111111111111111111111111111111112",
+    "txFromAddress": "4hBrUpsi1Acqr6XeQA6oZQozqa3ESfezkvjsZCxprnVJ"
+   },
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "Pre2ce4UVGe12icCHmg8Q1DLg2pYoQ6688ewYB1dnFZ",
+    "toToken": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "txFromAddress": "4hBrUpsi1Acqr6XeQA6oZQozqa3ESfezkvjsZCxprnVJ"
+   },
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "DKo57oeA89eD1YLZv6R8Cfee8CP17XnoL8kAC9AUpump",
+    "toToken": "Pre2ce4UVGe12icCHmg8Q1DLg2pYoQ6688ewYB1dnFZ",
+    "txFromAddress": "4hBrUpsi1Acqr6XeQA6oZQozqa3ESfezkvjsZCxprnVJ"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "GthicHJgp1iFpKHN5xghv84tSGjGYtJjNnRANbCHbANS",
+  "mint": "WXMRyRZhsa19ety5erZhHg4N3xj3EVN92u94422teJp",
+  "tx": "dAeoP73WVXFTp4dBL8BTamjhQbr3TFUx6U6ZThQ9Y1sA2Rv6BBJVGPF596kgkxZVyGjiqbRnk8jTwigK34knanZ",
+  "feePayer": "GthicHJgp1iFpKHN5xghv84tSGjGYtJjNnRANbCHbANS",
+  "recordedBuyTxs": 4,
+  "recordedBought": 0.19944659807,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "toToken": "WXMRyRZhsa19ety5erZhHg4N3xj3EVN92u94422teJp",
+    "txFromAddress": "GthicHJgp1iFpKHN5xghv84tSGjGYtJjNnRANbCHbANS"
+   },
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+    "toToken": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "txFromAddress": "GthicHJgp1iFpKHN5xghv84tSGjGYtJjNnRANbCHbANS"
+   },
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "LFrp6Ua6esWpBbjVvfPRFjX5PLw135b18fUSAiRpump",
+    "toToken": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+    "txFromAddress": "GthicHJgp1iFpKHN5xghv84tSGjGYtJjNnRANbCHbANS"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "GS4vF8Tm8b5AdwhQaYBrG2aKTLtS7Tgrq8wDN6ZQZWHW",
+  "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+  "tx": "3tLLCci6DdPE7aPzXDSrYYxpvbKGjAnwfJpaZTcKZN24RNQYawMQ2EYSPsaz1tmTznGxAWAxDCG1JoxTd1rL8shE",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "recordedBuyTxs": 4,
+  "recordedBought": 0.096948,
+  "receivedOnchain": 0.018492,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "toToken": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+    "txFromAddress": "GS4vF8Tm8b5AdwhQaYBrG2aKTLtS7Tgrq8wDN6ZQZWHW"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "GrwLaAKD7Sp8un7RShpr87MaCvkCBpGwvrjas6AmFiMU",
+  "mint": "Au6Lx5eEQUsANpPaMttLj1anZDXvVQj9fXyYwMpSpump",
+  "tx": "5HyqenJjsjE5VrQRvcwBmfBHQC1TpB3FcEwc3Fr2NLLiGjMwm3L5Lm6Xg3hjaW1TG1VsFT9dbsv1i9FGbU6TvZbD",
+  "feePayer": "GrwLaAKD7Sp8un7RShpr87MaCvkCBpGwvrjas6AmFiMU",
+  "recordedBuyTxs": 2,
+  "recordedBought": 52856.497862000004,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "Au6Lx5eEQUsANpPaMttLj1anZDXvVQj9fXyYwMpSpump",
+    "txFromAddress": "GrwLaAKD7Sp8un7RShpr87MaCvkCBpGwvrjas6AmFiMU"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "3G54rEU1cLiUxWE3SMxbvZYQ9J7FVJPb6yMQfZ2ZZieU",
+  "mint": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+  "tx": "4B7kr55XW56so2XLKnP7N4g5GXf8MFDsUdBSqL2xSL727zvJAKmVRaXPnNh2E1PbKK71TTPDKZ41dfL7PC1HvN5d",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "recordedBuyTxs": 3,
+  "recordedBought": 0.01451641,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "5Kjxg6X13axntM98AxJGjNQCB82YZWhSnvJVX78cpump",
+    "txFromAddress": "3G54rEU1cLiUxWE3SMxbvZYQ9J7FVJPb6yMQfZ2ZZieU"
+   },
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "toToken": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+    "txFromAddress": "3G54rEU1cLiUxWE3SMxbvZYQ9J7FVJPb6yMQfZ2ZZieU"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "3FGig9rYZ23w3bUEgpWxDEPmM8cJP4Vs76q5ThKXhsy2",
+  "mint": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+  "tx": "5fV3cgyXthuUDh2XtEsz1XCdLX1oqC59wygXPwNVgJ7cWJBSyRkfrW9AhVaiVi9wHusETW4pcrht4xmsrMR6BXVU",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "recordedBuyTxs": 15,
+  "recordedBought": 0.00491998,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+    "txFromAddress": "3FGig9rYZ23w3bUEgpWxDEPmM8cJP4Vs76q5ThKXhsy2"
+   },
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "7tFHmjGGg8Je88XgjxVWm4Co9G7SLb85MEzLiBokWgHw",
+    "toToken": "So11111111111111111111111111111111111111112",
+    "txFromAddress": "3FGig9rYZ23w3bUEgpWxDEPmM8cJP4Vs76q5ThKXhsy2"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "DERGaJoF58rQ9LxqncoKPRRRim8mEWFn7M2kRMpAqhUs",
+  "mint": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g",
+  "tx": "4VPTxbtmWXfWVBeLWkumxzxT9wosJW6Xq4cZuXudY1zYgNnKVWrVYx94muSra3tpqyir23MargZWg9NEGL1HL7uw",
+  "feePayer": "DERGaJoF58rQ9LxqncoKPRRRim8mEWFn7M2kRMpAqhUs",
+  "recordedBuyTxs": 4,
+  "recordedBought": 0.042176254000000066,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g",
+    "toToken": "HW2Sz6nNonYCfD59Ng5AeV1xtuU43xu7oktb2PPfpump",
+    "txFromAddress": "DERGaJoF58rQ9LxqncoKPRRRim8mEWFn7M2kRMpAqhUs"
+   },
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g",
+    "txFromAddress": "DERGaJoF58rQ9LxqncoKPRRRim8mEWFn7M2kRMpAqhUs"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "68giYYFtSsY32jBEqUJUYymya1HRXLmwGRBtLQczYiW6",
+  "mint": "SQQQAa3gUxgnqcEsdjPA4RQNQBgB97TnG2hJhk2WaGE",
+  "tx": "2HHdpm5CksA3zDsDisRrMrQme1nYrwJ5ApE1Xno7dMZFq3sneysPtwtw2vfE4ZrAX9aWk3svt85HDXTgkXoE4jvL",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "recordedBuyTxs": 1,
+  "recordedBought": 0.159708,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "toToken": "SQQQAa3gUxgnqcEsdjPA4RQNQBgB97TnG2hJhk2WaGE",
+    "txFromAddress": "68giYYFtSsY32jBEqUJUYymya1HRXLmwGRBtLQczYiW6"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "AuwynYZzmr5kfHfHCx8QrUyzMfyCxtPkh6paVCDJeahG",
+  "mint": "D42TjMjz5H7toPu5md5KBXreZkCSdZMEfLQwmBhJXvb1",
+  "tx": "62MKLn2a7ecvqpv1xx9Jeg7WfNfVrMGKAfeAqX3jfgUA3uGKdecMEDUT6r8WsZi357wSPv4TRbDiAqbMogDiGF4s",
+  "feePayer": "AuwynYZzmr5kfHfHCx8QrUyzMfyCxtPkh6paVCDJeahG",
+  "recordedBuyTxs": 1,
+  "recordedBought": 28011.945257,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "D42TjMjz5H7toPu5md5KBXreZkCSdZMEfLQwmBhJXvb1",
+    "txFromAddress": "AuwynYZzmr5kfHfHCx8QrUyzMfyCxtPkh6paVCDJeahG"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "9TFHNR5UTTvZrFVYHNq5ozUC6nKuthgCExxpE1hjh4t3",
+  "mint": "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump",
+  "tx": "54ZgR5mTcyApE96URGXWrp6ZLfxg6PtbSa6z5szowN329NWREm4jy2wCFmTiWEZzB634wA5XopHD4QN4QKihUc4L",
+  "feePayer": "9TFHNR5UTTvZrFVYHNq5ozUC6nKuthgCExxpE1hjh4t3",
+  "recordedBuyTxs": 3,
+  "recordedBought": 8.318506,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+    "toToken": "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump",
+    "txFromAddress": "9TFHNR5UTTvZrFVYHNq5ozUC6nKuthgCExxpE1hjh4t3"
+   },
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+    "txFromAddress": "9TFHNR5UTTvZrFVYHNq5ozUC6nKuthgCExxpE1hjh4t3"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "9NS4SmFiohnEzFNWNxMg6LuxYMzHuk4fh9fMDUsEEoyy",
+  "mint": "4f7zwn4ddRc7ahPNk6q6N7kfb5em6Ltjq3A5RyibKoya",
+  "tx": "5cvhk6z37wWhc6e9s57414GKjRQMgbf4AHvfWppPypfVB4LrCCQPWMTQq6pxV1Eke2cremtMdKjk7rF6FjDECCXk",
+  "feePayer": "9NS4SmFiohnEzFNWNxMg6LuxYMzHuk4fh9fMDUsEEoyy",
+  "recordedBuyTxs": 1,
+  "recordedBought": 515.107237,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "4f7zwn4ddRc7ahPNk6q6N7kfb5em6Ltjq3A5RyibKoya",
+    "txFromAddress": "9NS4SmFiohnEzFNWNxMg6LuxYMzHuk4fh9fMDUsEEoyy"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "Cd8yCheH2rwJPhHjxhkTZDtcjxo1bjBinprBT64TSyhi",
+  "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
+  "tx": "5xoZmxrdoNtBtm7ALjEtswe6HbyazQbcSfo3LgDPX4vTFiqQ4rWTrzBqfLLwtL6NCD4cTPKPT1SeR3ZhqS6YVbt7",
+  "feePayer": "Cd8yCheH2rwJPhHjxhkTZDtcjxo1bjBinprBT64TSyhi",
+  "recordedBuyTxs": 48,
+  "recordedBought": 231102.090931,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
+    "txFromAddress": "Cd8yCheH2rwJPhHjxhkTZDtcjxo1bjBinprBT64TSyhi"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "5He5nrTeAKw4VjnUYuKgiLpFZpc1NgQB78Hw4onpF6nk",
+  "mint": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+  "tx": "56YQo4hqG2J8E3VLNHd8dgeKtWkn3ti7LtvtJdS1f9R9DfYNaCLHAtbCVz4ZR6K6UtrM5XaR6EAyainUojNDQJ8P",
+  "feePayer": "5He5nrTeAKw4VjnUYuKgiLpFZpc1NgQB78Hw4onpF6nk",
+  "recordedBuyTxs": 14,
+  "recordedBought": 0.06397475,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+    "toToken": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+    "txFromAddress": "5He5nrTeAKw4VjnUYuKgiLpFZpc1NgQB78Hw4onpF6nk"
+   },
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "HQxsNzxryyZTCGXeVRqc1udXXYgDRHssk19VZWQBS5pS",
+    "toToken": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+    "txFromAddress": "5He5nrTeAKw4VjnUYuKgiLpFZpc1NgQB78Hw4onpF6nk"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "7TXjtCRXLL2Uho5wtMvkNpQwgmyFm5zzTw6dda9f4fLr",
+  "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+  "tx": "4L7i1VJv61cKmTySFmvkXTKBaKp9UYTTTARPrLxkJVDYyqMus5EKpupHNhA2xVrfGKp4TgbpQJ3XTcGVPw8RRAf5",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "recordedBuyTxs": 1,
+  "recordedBought": 0.012793,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "toToken": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+    "txFromAddress": "7TXjtCRXLL2Uho5wtMvkNpQwgmyFm5zzTw6dda9f4fLr"
+   }
+  ],
+  "feePayerList": [
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+    "toToken": "HuAXPyDWDaMYFKuwQHpqL1oPnj93zdzWmtvFGzCeCUa7",
+    "txFromAddress": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51"
+   }
+  ]
+ },
+ {
+  "wallet": "CZvUspGUYA8YCtSUSv6SveTTHyg4GYSTWhSEu8tWfroC",
+  "mint": "8THZ69JP2ErZuHVj4G5rcwkFfsQafp5mQsaoQReApump",
+  "tx": "3FWSf91W7JAAZ8nQQwzRUWBHaE8b4XjA4tRBD4jVzPyjKLHDLGxSwCHfWSdWetQtTWiDVdyNWs6KZX1D8taG9PNY",
+  "feePayer": "CZvUspGUYA8YCtSUSv6SveTTHyg4GYSTWhSEu8tWfroC",
+  "recordedBuyTxs": 5,
+  "recordedBought": 307760.58403100003,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "8THZ69JP2ErZuHVj4G5rcwkFfsQafp5mQsaoQReApump",
+    "txFromAddress": "CZvUspGUYA8YCtSUSv6SveTTHyg4GYSTWhSEu8tWfroC"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "9uQL51kQEVTFGtNvQg1miCPe6us8piL9tLkLRm3GH3EF",
+  "mint": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+  "tx": "4SL1GBocCEr51kv422VDXdyeM6A81gAQFB8FPL15o8emrr6FEuY9psPYhfXzLap7cjT6vjPnVke9wyHjio8USsJk",
+  "feePayer": "9uQL51kQEVTFGtNvQg1miCPe6us8piL9tLkLRm3GH3EF",
+  "recordedBuyTxs": 28,
+  "recordedBought": 4.962849,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+    "txFromAddress": "9uQL51kQEVTFGtNvQg1miCPe6us8piL9tLkLRm3GH3EF"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "4U1YaWLS3rY41s7EhAAZTWHVFu6fEyJQtjetSXPjteTo",
+  "mint": "2tHPtosmh76mmJHeskid7nYUeHjGUQ4ZAYChwdGJpump",
+  "tx": "3KnEvkkDjzb6reWAbPvff6beiAHeCrBoWQXCbQjik95oJ2uZrt23ZrfBYv1MespngwtwfTR1aF1LZoYPjWryry5z",
+  "feePayer": "4U1YaWLS3rY41s7EhAAZTWHVFu6fEyJQtjetSXPjteTo",
+  "recordedBuyTxs": 5,
+  "recordedBought": 13188.502591,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "2tHPtosmh76mmJHeskid7nYUeHjGUQ4ZAYChwdGJpump",
+    "txFromAddress": "4U1YaWLS3rY41s7EhAAZTWHVFu6fEyJQtjetSXPjteTo"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "F3xMKDdCmmKd9LcwfodagTixkB565BXap29YiddJXB9K",
+  "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+  "tx": "2qQqX81An1tU77iuiohhzVd6GTkZpzXuqqJ2fiEUBtazmAXiQxJDQqQCKC4Ekzws9EZAb7mHBETZ6CUBHt28Wcfg",
+  "feePayer": "F3xMKDdCmmKd9LcwfodagTixkB565BXap29YiddJXB9K",
+  "recordedBuyTxs": 4,
+  "recordedBought": 1.185e-05,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "6nSM2HxvaetyDrUYjjAUKwgWGi8CGjmboLee7wcHeKN4",
+    "toToken": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+    "txFromAddress": "F3xMKDdCmmKd9LcwfodagTixkB565BXap29YiddJXB9K"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "9HwEA8Q49KkbS9AhMAZQzRr4dhcK9aqM1Z4NpUyNzmhQ",
+  "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+  "tx": "4gnVxQhKrR5G1nJ1zwdu6m9gNoTg6qrjRarfi263wEfWEuc1rZfCgwKzaqcqeyP9smh3MWb33GzFMnRrtYzqnX4s",
+  "feePayer": "9HwEA8Q49KkbS9AhMAZQzRr4dhcK9aqM1Z4NpUyNzmhQ",
+  "recordedBuyTxs": 1,
+  "recordedBought": 167.537089,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "3w67qwokqjcS6KbZhzNonhmFNGjYbWneB7g5HTXwpump",
+    "txFromAddress": "9HwEA8Q49KkbS9AhMAZQzRr4dhcK9aqM1Z4NpUyNzmhQ"
+   },
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "2bCCHQadi4QeHWPKG3w13siCyWWQPgkFtniouTqVpump",
+    "toToken": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+    "txFromAddress": "9HwEA8Q49KkbS9AhMAZQzRr4dhcK9aqM1Z4NpUyNzmhQ"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "Bpeb8Z4zg2osfaNddy4FyPGFLYPXPowcfFzYK1JtyzH6",
+  "mint": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+  "tx": "5M7AMfnKtA3VAwWmFy9q5eKpSjDD2GyC9UYUFhhwFTA6dpcnntrrMZMfZE9FDH6YVh8hhJ2gxGc7y6CcmmEfDi4x",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "recordedBuyTxs": 1,
+  "recordedBought": 0.00108727,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+    "txFromAddress": "Bpeb8Z4zg2osfaNddy4FyPGFLYPXPowcfFzYK1JtyzH6"
+   },
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "SNAPcESrvnH8yUdgeMF6xm1hym9b6hW6s8YeqeHdZFz",
+    "toToken": "So11111111111111111111111111111111111111112",
+    "txFromAddress": "Bpeb8Z4zg2osfaNddy4FyPGFLYPXPowcfFzYK1JtyzH6"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "BdHoQata8zumBBpHA92VZmh21SmNAqS6JmEb4bSM21bo",
+  "mint": "MRNAzXzhNcaEXJPibHEn8cd4vyekCDiivTyEwswLUCT",
+  "tx": "49e1Cqb3w2Y8RCUPFPo8wEFq7RMwfkRowzy85cr6d4MUrP75iKd27xNPhQmVuShdc3ci261zEAritRL7GsNjuRbG",
+  "feePayer": "BdHoQata8zumBBpHA92VZmh21SmNAqS6JmEb4bSM21bo",
+  "recordedBuyTxs": 4,
+  "recordedBought": 1.842106,
+  "receivedOnchain": 1.498272,
+  "walletList": [
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "3hM1cuJ2wQS9fY6hmMMZEotjC9ZDc1n5kQ1xgRCypump",
+    "toToken": "MRNAzXzhNcaEXJPibHEn8cd4vyekCDiivTyEwswLUCT",
+    "txFromAddress": "BdHoQata8zumBBpHA92VZmh21SmNAqS6JmEb4bSM21bo"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "63YCxsKQHRMAHH7SNMsGhVULRXCLt7dwRd7PtFqNbr3y",
+  "mint": "DFMt2FyLpB6ekPNAzVErLXgpSnJ9CRf1VnxBAkTLpump",
+  "tx": "2GyPAtwPvuMuwNq534GrZwJta5KKGUUgeSxx4d98XnaKrm7un8L7Hen2wWMigpDZT716KqgvTiR2AhEK3nDqgqeK",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "recordedBuyTxs": 1,
+  "recordedBought": 11622.919332,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "DFMt2FyLpB6ekPNAzVErLXgpSnJ9CRf1VnxBAkTLpump",
+    "txFromAddress": "63YCxsKQHRMAHH7SNMsGhVULRXCLt7dwRd7PtFqNbr3y"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "Cd8yCheH2rwJPhHjxhkTZDtcjxo1bjBinprBT64TSyhi",
+  "mint": "Fkc9FKhK1K8FSPtKkcjfGkpeb4waa3DspRXHmwvvpump",
+  "tx": "24UUhCokxTcCZzhhnBtBqzFzfT8H9YzB25KMrHMQyYYyfNogJDbarzbYS1Rga6D7BiK4viYpCLebFGW5ZPbGFtEH",
+  "feePayer": "Cd8yCheH2rwJPhHjxhkTZDtcjxo1bjBinprBT64TSyhi",
+  "recordedBuyTxs": 1,
+  "recordedBought": 14057.641797,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "Fkc9FKhK1K8FSPtKkcjfGkpeb4waa3DspRXHmwvvpump",
+    "txFromAddress": "Cd8yCheH2rwJPhHjxhkTZDtcjxo1bjBinprBT64TSyhi"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "CjeALBBzoU55BM3gtkkwS5rGQ2CccTkCv9Xce91JepYA",
+  "mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+  "tx": "YxCvJSWFmDcFn65jHrz9iXkf6eydU645HYazbgKMScWznkxmxs99zDjJ9Bsyv2PnLYrduJ7Kp3fgrYWhLcKuEdj",
+  "feePayer": "CjeALBBzoU55BM3gtkkwS5rGQ2CccTkCv9Xce91JepYA",
+  "recordedBuyTxs": 29,
+  "recordedBought": 0.0130826,
+  "receivedOnchain": 0.00011341,
+  "walletList": [
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "GTJnuRQnxGcXhv3ahEUYCWBMRdqcNEbVp3Do8R5CETCH",
+    "toToken": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+    "txFromAddress": "CjeALBBzoU55BM3gtkkwS5rGQ2CccTkCv9Xce91JepYA"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "3G54rEU1cLiUxWE3SMxbvZYQ9J7FVJPb6yMQfZ2ZZieU",
+  "mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+  "tx": "3sMKvYezBZYa1ZPANEXa6X5RHYwtn53qup3rNfspJzm1xtha57z5RuJCKbYsto1NGPypEXQpYvwdAnXSxfV6UmkD",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "recordedBuyTxs": 5,
+  "recordedBought": 1.7459999999999985e-05,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+    "toToken": "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH",
+    "txFromAddress": "3G54rEU1cLiUxWE3SMxbvZYQ9J7FVJPb6yMQfZ2ZZieU"
+   },
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+    "toToken": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+    "txFromAddress": "3G54rEU1cLiUxWE3SMxbvZYQ9J7FVJPb6yMQfZ2ZZieU"
+   },
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "toToken": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+    "txFromAddress": "3G54rEU1cLiUxWE3SMxbvZYQ9J7FVJPb6yMQfZ2ZZieU"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "EPpcDH4TMXCzHEnvssRMw99WSCeeJpxnDfaPceSQeerZ",
+  "mint": "6ZbWPYxFf8XyQ6dncrPAef1yz4W9nRF6rX3CYuE7pump",
+  "tx": "3wusqYiJKSPtJ8WJKbV5ZGVstUQYeQspog8izEX6Q6aRzDTFE9asUznWiNp4h9Q3CNMmafuFkdwa1dmEMdECymAx",
+  "feePayer": "EPpcDH4TMXCzHEnvssRMw99WSCeeJpxnDfaPceSQeerZ",
+  "recordedBuyTxs": 1,
+  "recordedBought": 401281.853238,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "6ZbWPYxFf8XyQ6dncrPAef1yz4W9nRF6rX3CYuE7pump",
+    "txFromAddress": "EPpcDH4TMXCzHEnvssRMw99WSCeeJpxnDfaPceSQeerZ"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "EHxRVsfxXMV357tCR3HTm3K9636GEPfuTEkQ8Pkii12V",
+  "mint": "8SacNb6sgiAcscRe4m915B6nL9XX55dk8FS7L532pump",
+  "tx": "4wyVUSd9oShie2XdSRmDKu4aSdugx5wZsm6JjgbaaTEvUK4sHKjyharZFYxvLVE6m4M3sgx9MWZxyS7sVxLxyJbY",
+  "feePayer": "EHxRVsfxXMV357tCR3HTm3K9636GEPfuTEkQ8Pkii12V",
+  "recordedBuyTxs": 1,
+  "recordedBought": 5648.995613000006,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp",
+    "toToken": "So11111111111111111111111111111111111111112",
+    "txFromAddress": "EHxRVsfxXMV357tCR3HTm3K9636GEPfuTEkQ8Pkii12V"
+   },
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "ETA2eCT7kj1z3SXtKrCdvEifNcgbsvwMgxzEb3xWpump",
+    "toToken": "8SacNb6sgiAcscRe4m915B6nL9XX55dk8FS7L532pump",
+    "txFromAddress": "EHxRVsfxXMV357tCR3HTm3K9636GEPfuTEkQ8Pkii12V"
+   },
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "8SacNb6sgiAcscRe4m915B6nL9XX55dk8FS7L532pump",
+    "toToken": "XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp",
+    "txFromAddress": "EHxRVsfxXMV357tCR3HTm3K9636GEPfuTEkQ8Pkii12V"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "ChW3HjqMPjV3jkdAXXcXMXkXQyhNrU5DLQ8bqxpSxJew",
+  "mint": "HsprHxBRgiVaQdRf3TnKNuZZtaX9JUSPgMFdAkk6pump",
+  "tx": "5noSSNm4eG9AVrVcTHWrmsDx4T7kK4YUxfpnoaz27XvSk142Sk8JLss1bQhcHjGiBMPAWtfYjA77KsyGkPwpc76",
+  "feePayer": "ChW3HjqMPjV3jkdAXXcXMXkXQyhNrU5DLQ8bqxpSxJew",
+  "recordedBuyTxs": 112,
+  "recordedBought": 214316.41848,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "HsprHxBRgiVaQdRf3TnKNuZZtaX9JUSPgMFdAkk6pump",
+    "txFromAddress": "ChW3HjqMPjV3jkdAXXcXMXkXQyhNrU5DLQ8bqxpSxJew"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "9HwEA8Q49KkbS9AhMAZQzRr4dhcK9aqM1Z4NpUyNzmhQ",
+  "mint": "5QYFm3aBvezHFpJG4gEn11uYkPmbx1qdRAur3eRU3G7X",
+  "tx": "JqsvuyYmQbnJiXyFZGXU84mEec1ETbsbuqtVgggEEGcbmiDa2mh77fnrE6ebEUCVizQFUtKXsDYk3hQoWsxDaCK",
+  "feePayer": "9HwEA8Q49KkbS9AhMAZQzRr4dhcK9aqM1Z4NpUyNzmhQ",
+  "recordedBuyTxs": 1,
+  "recordedBought": 3616.306283999991,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "5QYFm3aBvezHFpJG4gEn11uYkPmbx1qdRAur3eRU3G7X",
+    "toToken": "So11111111111111111111111111111111111111112",
+    "txFromAddress": "9HwEA8Q49KkbS9AhMAZQzRr4dhcK9aqM1Z4NpUyNzmhQ"
+   },
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+    "toToken": "So11111111111111111111111111111111111111112",
+    "txFromAddress": "9HwEA8Q49KkbS9AhMAZQzRr4dhcK9aqM1Z4NpUyNzmhQ"
+   },
+   {
+    "kind": "sell",
+    "isAnomalous": false,
+    "fromToken": "DKYcjobF7HPtL9RyQBRdeRQ2iWvizpfbgWwPWNXdpump",
+    "toToken": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+    "txFromAddress": "9HwEA8Q49KkbS9AhMAZQzRr4dhcK9aqM1Z4NpUyNzmhQ"
+   },
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "DKYcjobF7HPtL9RyQBRdeRQ2iWvizpfbgWwPWNXdpump",
+    "toToken": "5QYFm3aBvezHFpJG4gEn11uYkPmbx1qdRAur3eRU3G7X",
+    "txFromAddress": "9HwEA8Q49KkbS9AhMAZQzRr4dhcK9aqM1Z4NpUyNzmhQ"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "ChW3HjqMPjV3jkdAXXcXMXkXQyhNrU5DLQ8bqxpSxJew",
+  "mint": "Eyo1o3QYKQwdvP6UtK9dQLTZj2BBtoJdN4tMWB2Dpump",
+  "tx": "5wTkRHE2sBnvCmLV8xXeMennWUN8pPcZztBkeiRoBwUhszqhWsiWgWnQvXzfdn9xnwvrdEd6p1Yfx5kzFDBfwFE7",
+  "feePayer": "ChW3HjqMPjV3jkdAXXcXMXkXQyhNrU5DLQ8bqxpSxJew",
+  "recordedBuyTxs": 1,
+  "recordedBought": 688708.993011,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "Eyo1o3QYKQwdvP6UtK9dQLTZj2BBtoJdN4tMWB2Dpump",
+    "txFromAddress": "ChW3HjqMPjV3jkdAXXcXMXkXQyhNrU5DLQ8bqxpSxJew"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "453dUrBKmYSRbju5XMGhpatavLqtuaQgyTxkaNMfts4H",
+  "mint": "Xsv9hRk1z5ystj9MhnA7Lq4vjSsLwzL2nxrwmwtD3re",
+  "tx": "3RXxYcN2SEAAFpSwB1rz3uRwdBmNtVoGbahMni9uwnwgwx2rvTf98RBhdAmaTwwsnfvceUo5vGLvAoCsG2Rz9pDh",
+  "feePayer": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+  "recordedBuyTxs": 1,
+  "recordedBought": 0.015146339999999925,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "Xsv9hRk1z5ystj9MhnA7Lq4vjSsLwzL2nxrwmwtD3re",
+    "toToken": "ELtScEXTwPghGGphuKU9NQ4QW2AQjgokFVFa7whzpump",
+    "txFromAddress": "453dUrBKmYSRbju5XMGhpatavLqtuaQgyTxkaNMfts4H"
+   },
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "toToken": "Xsv9hRk1z5ystj9MhnA7Lq4vjSsLwzL2nxrwmwtD3re",
+    "txFromAddress": "453dUrBKmYSRbju5XMGhpatavLqtuaQgyTxkaNMfts4H"
+   },
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "toToken": "Xsv9hRk1z5ystj9MhnA7Lq4vjSsLwzL2nxrwmwtD3re",
+    "txFromAddress": "453dUrBKmYSRbju5XMGhpatavLqtuaQgyTxkaNMfts4H"
+   }
+  ],
+  "feePayerList": []
+ },
+ {
+  "wallet": "Cd8yCheH2rwJPhHjxhkTZDtcjxo1bjBinprBT64TSyhi",
+  "mint": "7dc3gFoyuDCPWjrfZfX99uasJJSceAJx5ucE8bDGpump",
+  "tx": "67gf2zTPh6Ho4qZ8gYKJEeDe1zp8u2kCFhXqz7yae7HvpkBTDzx1oqmWh1VUy13pjtEGUJX9ecvStoUEmiixKxPq",
+  "feePayer": "Cd8yCheH2rwJPhHjxhkTZDtcjxo1bjBinprBT64TSyhi",
+  "recordedBuyTxs": 1,
+  "recordedBought": 1292.12633,
+  "receivedOnchain": 0.0,
+  "walletList": [
+   {
+    "kind": "buy",
+    "isAnomalous": false,
+    "fromToken": "So11111111111111111111111111111111111111112",
+    "toToken": "7dc3gFoyuDCPWjrfZfX99uasJJSceAJx5ucE8bDGpump",
+    "txFromAddress": "Cd8yCheH2rwJPhHjxhkTZDtcjxo1bjBinprBT64TSyhi"
+   }
+  ],
+  "feePayerList": []
+ }
+]
