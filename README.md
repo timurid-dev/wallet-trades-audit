@@ -7,12 +7,22 @@ Two questions:
 1. How often do simple "trading habit" rules fire on outcomes that were shuffled at random?
 2. When a wallet's trade history says a token is still held, is it in the wallet?
 
-The `results/` folder holds the outputs used in the article. Raw CoinGecko responses are not included; `collect.mjs` fetches a fresh sample with your own key. Every transaction hash in `results/` can be checked in any Solana explorer.
+The `results/` folder holds the outputs used in the article:
+
+- `positions_150.json`: the 150 classified positions and the transaction that explains each.
+- `missing_sales_51.json`: the 51 missing sales and the rows found for each in the wallet's and the fee payer's trade lists.
+- `phantom_buys_71.json`: the 71 buys whose tokens never reached the wallet, with recorded and received amounts.
+- `transfer_fee_9.json`: the 9 remaining mints, their Token-2022 transfer fee and the shortfall it explains.
+- `sponsored_swaps_60.json`: 60 random swaps paid by one fee payer, the list each was found in, and the top-level programs each transaction calls.
+- `summary.txt`: output of `summarize.py`.
+- `habits_raw.txt`, `habits_verified.txt`: output of `analyze_sample.mjs` without and with `VERIFIED=1`.
+
+Raw CoinGecko responses are not included; `collect.mjs` fetches a fresh sample with your own key. Every transaction hash in `results/` can be checked in any Solana explorer.
 
 ## Requirements
 
-- Node 24 (built-in TypeScript type stripping is used to import the Tokenlens engine).
-- Python 3.11+ (standard library only).
+- Node 24, for its built-in TypeScript type stripping, which the scripts use to import the Tokenlens engine. Tested with 24.14.1.
+- Python 3, standard library only. Tested with 3.13.
 - A CoinGecko API key with access to the wallet endpoints (Analyst plan or above), in `CG_PRO_API_KEY`.
 - The public Solana RPC (`api.mainnet-beta.solana.com`). Scripts sleep and retry on HTTP 429, so the RPC steps are slow.
 - Tokenlens engine at commit `16de3d4`:
@@ -35,7 +45,7 @@ git -C tokenlens checkout 16de3d4
 | 7. Check every recorded buy of the phantom positions | `python -I verify_pass_through.py` | `data/pass_through_full.json` |
 | 8. Look up missing sales in the wallet's and the fee payer's trade lists | `python -I check_attribution.py 1000 sold_unrecorded`, `python -I check_attribution.py 1000 sold_unrecorded anom`, `python -I check_attribution.py 1000 pass_through` | `data/attribution_*.json` |
 | 9. Token-2022 transfer fee of the remaining mints | `python -I check_mint_fee.py` | `data/mint_fees.json` |
-| 10. 60 random swaps paid by the busiest fee payer (12 from each of its 1,000-transaction windows before 5 evenly spaced missing sales), looked up in both trade lists | `python -I check_sponsored.py` | `data/sponsored_random.json` |
+| 10. 60 random swaps paid by the busiest fee payer, looked up in both trade lists: 12 from its 1,000 transactions before each of 5 evenly spaced missing sales | `python -I check_sponsored.py` | `data/sponsored_random.json` |
 | 11. Numbers and exported results | `python -I summarize.py`, `python -I export_results.py` | `results/` |
 
 `python -I digest_tx.py <wallet> <signature>` prints the fee payer, signers and per-owner token balance changes of a cached transaction.
@@ -46,7 +56,7 @@ git -C tokenlens checkout 16de3d4
 - Gone: the wallet's on-chain balance of the mint is below 5% of the amount the engine thinks is held.
 - Classes in `classify_exits.py`, decided per transaction by comparing the wallet's on-chain token delta with the delta recorded in its trade list:
   - `pass_through`: a buy is recorded, but the tokens never reach a token account owned by the wallet.
-  - `sold_unrecorded`: the wallet's tokens leave, SOL or a stablecoin comes back to the wallet, and the sale is not in the wallet's trade list.
+  - `sold_unrecorded`: the wallet's tokens leave, SOL or a stablecoin comes back to the wallet, and the leg that sells the token is not in the wallet's trade list. A later hop of the same transaction may be there.
   - `transferred`: the tokens go to another owner and nothing comes back to the wallet in that transaction.
   - `other`: the wallet received less than the recorded amount and nobody else gained the token in that transaction. All 9 cases in this sample are Token-2022 transfer fees (`check_mint_fee.py`).
   - `burned`: the tokens were burned.
@@ -55,8 +65,9 @@ git -C tokenlens checkout 16de3d4
 
 - Wallets come from buyers in trending, top-volume and new Solana pools on one day, so the sample leans toward memecoin traders.
 - The bot rule lets through some executor and bundle wallets.
-- Balances were read 0.01 to 0.74 hours after each wallet's trade snapshot.
+- Balances were read 0.01 to 0.74 hours (median 0.2) after each wallet's trade snapshot.
 - The scripts describe what the trade lists contain. They do not show how CoinGecko assigns trades to wallets.
+- The check of sponsored swaps covers one fee payer and five windows of a few minutes.
 - Re-running `collect.mjs` gives a different sample.
 
 ## License
