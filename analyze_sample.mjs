@@ -9,6 +9,7 @@ const TZ = Number(process.env.TZ_MIN ?? 0)
 const NAIVE_DELTA = 0.15
 const PERMUTATIONS = 200
 const VERIFIED = !!process.env.VERIFIED
+const MOVE_HOLD = !!process.env.MOVE_HOLD
 const BAL = VERIFIED ? JSON.parse(readFileSync(`${ROOT}/balances.json`, 'utf8')) : {}
 let droppedUnverified = 0
 
@@ -91,7 +92,10 @@ function shuffled(items, rand) {
     const j = Math.floor(rand() * (i + 1))
     ;[os[i], os[j]] = [os[j], os[i]]
   }
-  return items.map((s, i) => ({ ...s, o: { ...s.o, pnlUsd: os[i].pnlUsd, returnPct: os[i].returnPct } }))
+  return items.map((s, i) => ({
+    ...s,
+    o: { ...s.o, pnlUsd: os[i].pnlUsd, returnPct: os[i].returnPct, holdSec: (MOVE_HOLD ? os[i] : s.o).holdSec },
+  }))
 }
 
 const files = readdirSync(`${ROOT}/dump`).filter((f) => f.endsWith('.json'))

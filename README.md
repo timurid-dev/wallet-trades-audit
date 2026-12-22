@@ -17,6 +17,7 @@ The `results/` folder holds the outputs used in the article:
 - `demo_card_26.json`: the 26 open positions older than a day that the engine builds for one of the app's demo wallets on 5 December 2026, 23:53 UTC, with the on-chain balance at that minute. The 23 losing tokens on the app card shown in the article are among them.
 - `summary.txt`: output of `summarize.py`.
 - `habits_raw.txt`, `habits_verified.txt`: output of `analyze_sample.mjs` without and with `VERIFIED=1`.
+- `habits_move_hold.txt`: output with `MOVE_HOLD=1`. It repeats a mistake from my first shuffle, which moved the holding time along with the profit. The "sold within 10 minutes" check uses that time, so false alarms of the rank test go up from 14% to 28%.
 
 The `images/` folder holds the article's pictures.
 
@@ -41,7 +42,7 @@ git -C tokenlens checkout 16de3d4
 |---|---|---|
 | 1. Sample wallets and fetch their data (about 9,000 API calls) | `TARGET=200 MAX_CAND=480 SPACING=240 WORKERS=10 node collect.mjs` | `data/dump/`, `data/candidates.json` |
 | 2. On-chain balances of open positions | `ALL=1 node rpc_check.mjs`, then `node rpc_check.mjs` | `data/balances.json`, `data/gone.json` |
-| 3. Habit rules on real and shuffled outcomes | `node analyze_sample.mjs`, `VERIFIED=1 node analyze_sample.mjs` | stdout |
+| 3. Habit rules on real and shuffled outcomes | `node analyze_sample.mjs`, `VERIFIED=1 node analyze_sample.mjs`, `MOVE_HOLD=1 node analyze_sample.mjs` | stdout |
 | 4. Engine's rank test vs Monte Carlo permutation | `node export_groups.mjs && python -I check_ranktest.py` | stdout |
 | 5. CoinGecko /pnl on positions that left the wallet | `node diag_gone.mjs` | stdout |
 | 6. Classify 150 random positions that left the wallet | `python -I classify_exits.py 150` | `data/exits_v4.json` |

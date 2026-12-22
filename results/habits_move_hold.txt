@@ -1,0 +1,22 @@
+dumps 418, empty 2, bots 208, humans 208
+
+humans with >=10 settled positions and some loss: 130
+held-loser share of losses: median 23%, p25 5%, p75 65%
+wallets where held losers >= 50% of losses: 49/130
+wallets where held losers >= 20% and >=5 of them (engine shows insight): 58/130
+pooled: held losses $177312 of $398151 = 45%
+held losers median return per wallet: median -37%; sold losers: -20%
+held losers total 2078, down >=90%: 508
+unpriced open positions (excluded): 548 of 3686 open, cost $17612
+
+CoinGecko /pnl all-time: unrealized share of losses median 52% over 191 wallets; >=50% in 101
+
+pattern tests on 122 wallets (>=10 settled, >=1 testable lens; night excluded); engine/mirror mismatches 0
+  lenses testable per wallet: median 5
+  real data, wallets with >=1 habit: naive 94/122, shipped test 57/122, holm 38/122
+  shuffled outcomes, mean false-alarm rate per wallet: naive 74%, shipped 28%, holm 15%
+  by lens: naive {"launch-hour":24,"quick-flip":58,"run-up":37,"big-size":37,"after-loss":17,"new-pool":23}
+  by lens: shipped {"run-up":14,"big-size":8,"after-loss":4,"new-pool":16,"launch-hour":12,"quick-flip":32}
+  by lens: holm {"quick-flip":23,"big-size":5,"after-loss":3,"run-up":6,"launch-hour":6,"new-pool":3}
+
+wallet trades latency: n 709, median 0.4s, p90 1.0s, max 1.7s, >20s 0
