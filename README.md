@@ -1,6 +1,6 @@
 # wallet-trades-audit
 
-Scripts and results behind the article on checking the CoinGecko wallet endpoints and the Tokenlens coach against Solana on-chain data (trade snapshots taken on 18 December 2026, 20:55 to 21:33 UTC; balances read 21:11 to 21:42 UTC).
+Scripts and results behind the article [My crypto app was wrong about 9 bags out of 10](https://dev.to/tibraid/my-crypto-app-was-wrong-about-9-bags-out-of-10-3ie7), which checks the CoinGecko wallet endpoints and the Tokenlens coach against Solana on-chain data (trade snapshots taken on 18 December 2026, 20:55 to 21:33 UTC; balances read 21:11 to 21:42 UTC).
 
 Two questions:
 
@@ -59,7 +59,7 @@ git -C tokenlens checkout 16de3d4
 - Bot: more than 50 trades per active day (the engine's own rule). Bots are skipped.
 - Gone: the wallet's on-chain balance of the mint is below 5% of the amount the engine thinks is held.
 - Classes in `classify_exits.py`, decided per transaction by comparing the wallet's on-chain token delta with the delta recorded in its trade list:
-  - `pass_through`: a buy is recorded, but the tokens never reach a token account owned by the wallet.
+  - `pass_through`: a buy is recorded, but the wallet's balance of the token doesn't grow in that transaction. The token is a route hop, or the wallet buys for someone else and forwards the tokens at once, sometimes through a temporary account it closes in the same transaction.
   - `sold_unrecorded`: the wallet's tokens leave, SOL or a stablecoin comes back to the wallet, and the leg that sells the token is not in the wallet's trade list. A later hop of the same transaction may be there.
   - `transferred`: the tokens go to another owner and nothing comes back to the wallet in that transaction.
   - `other`: the wallet received less than the recorded amount and nobody else gained the token in that transaction. All 9 cases in this sample are Token-2022 transfer fees (`check_mint_fee.py`).
