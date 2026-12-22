@@ -14,8 +14,11 @@ The `results/` folder holds the outputs used in the article:
 - `phantom_buys_71.json`: the 71 buys whose tokens never reached the wallet, with recorded and received amounts.
 - `transfer_fee_9.json`: the 9 remaining mints, their Token-2022 transfer fee and the shortfall it explains.
 - `sponsored_swaps_60.json`: 60 random swaps paid by one fee payer, the list each was found in, and the top-level programs each transaction calls.
+- `demo_card_26.json`: the 26 open positions older than a day that the engine builds for one of the app's demo wallets on 5 December 2026, 23:53 UTC, with the on-chain balance at that minute. The 23 losing tokens on the app card shown in the article are among them.
 - `summary.txt`: output of `summarize.py`.
 - `habits_raw.txt`, `habits_verified.txt`: output of `analyze_sample.mjs` without and with `VERIFIED=1`.
+
+The `images/` folder holds the article's pictures.
 
 Raw CoinGecko responses are not included; `collect.mjs` fetches a fresh sample with your own key. Every transaction hash in `results/` can be checked in any Solana explorer.
 
@@ -47,6 +50,7 @@ git -C tokenlens checkout 16de3d4
 | 9. Token-2022 transfer fee of the remaining mints | `python -I check_mint_fee.py` | `data/mint_fees.json` |
 | 10. 60 random swaps paid by the busiest fee payer, looked up in both trade lists: 12 from its 1,000 transactions before each of 5 evenly spaced missing sales | `python -I check_sponsored.py` | `data/sponsored_random.json` |
 | 11. Numbers and exported results | `python -I summarize.py`, `python -I export_results.py` | `results/` |
+| 12. Balances behind the app card in the article (separate from the sample) | `node check_demo_card.mjs` | `results/demo_card_26.json` |
 
 `python -I digest_tx.py <wallet> <signature>` prints the fee payer, signers and per-owner token balance changes of a cached transaction.
 
